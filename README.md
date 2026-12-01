@@ -447,6 +447,7 @@ tools/iowa.mjs, unruly.mjs  the Iowa pages and Unruly Drums' folders, as their r
 tools/sampler.mjs         played instruments (pianos, strings, winds…) from a library's recordings
 tools/sfz.mjs             an SFZ program read as a player reads it, for the recipes that map one
 tools/private.mjs         what makes a pack someone's own, which never comes here
+tools/names.mjs           file names any computer keeps (no ":" and the like); names.test.mjs tests them
 tools/checksums.mjs       files.sha256 and the pack's size, from a pack installed in HO[LO]'s data folder
 tools/readme.mjs          the parts of the READMEs that come from the maps (the catalog, each pack's facts)
 tools/check.mjs           every pack checked with HO[LO] Desk's own code (what CI runs)
@@ -489,6 +490,12 @@ pnpm --dir ../holo-desk install
    ```bash
    node tools/check.mjs
    ```
+
+   Among the rest, every file it names must be one any computer keeps: no `: * ? " < > | \`, no name
+   ending in a dot or a space or named as a Windows device (CON, NUL, COM1…), and no two the same but for
+   case. A recipe names its files so (`portableName` in tools/names.mjs); a library taken whole from git
+   whose names aren't is made into files instead (a recipe, mode `mix`). The tools' own tests:
+   `node --test 'tools/*.test.mjs'`.
 
 5. **Open a pull request.** Once it's merged, `pnpm packs lock` in HO[LO] Desk brings it to the studio.
 

@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "check": "node tools/check.mjs && node tools/readme.mjs --check",
+    "test": "node --test 'tools/*.test.mjs'",
     "checksums": "node tools/checksums.mjs",
     "readme": "node tools/readme.mjs"
   }

@@ -53,7 +53,7 @@
   },
   "bits": 16,
   "files": {
-   "tabla/dha/mihir:Dha.wav": {
+   "tabla/dha/mihir-Dha.wav": {
     "in": [
      [
       "mihir:Dha.wav",
@@ -67,7 +67,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/dhin/mihir:Dhin.wav": {
+   "tabla/dhin/mihir-Dhin.wav": {
     "in": [
      [
       "mihir:Dhin.wav",
@@ -81,7 +81,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/ge/mihir:Ge.wav": {
+   "tabla/ge/mihir-Ge.wav": {
     "in": [
      [
       "mihir:Ge.wav",
@@ -95,7 +95,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/ke/mihir:Ke.wav": {
+   "tabla/ke/mihir-Ke.wav": {
     "in": [
      [
       "mihir:Ke.wav",
@@ -109,7 +109,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/na/mihir:Na.wav": {
+   "tabla/na/mihir-Na.wav": {
     "in": [
      [
       "mihir:Na.wav",
@@ -123,7 +123,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/re/mihir:Re.wav": {
+   "tabla/re/mihir-Re.wav": {
     "in": [
      [
       "mihir:Re.wav",
@@ -137,7 +137,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/ta/mihir:Ta.wav": {
+   "tabla/ta/mihir-Ta.wav": {
     "in": [
      [
       "mihir:Ta.wav",
@@ -151,7 +151,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/te/mihir:Te.wav": {
+   "tabla/te/mihir-Te.wav": {
     "in": [
      [
       "mihir:Te.wav",
@@ -165,7 +165,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/tin/mihir:Tin.wav": {
+   "tabla/tin/mihir-Tin.wav": {
     "in": [
      [
       "mihir:Tin.wav",
@@ -179,7 +179,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "tabla/tu/mihir:Tu.wav": {
+   "tabla/tu/mihir-Tu.wav": {
     "in": [
      [
       "mihir:Tu.wav",
@@ -193,7 +193,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/na/sonic:tabla_na.wav": {
+   "strokes/na/sonic-tabla_na.wav": {
     "in": [
      [
       "sonic:tabla_na.flac",
@@ -207,7 +207,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/na-open/sonic:tabla_na_o.wav": {
+   "strokes/na-open/sonic-tabla_na_o.wav": {
     "in": [
      [
       "sonic:tabla_na_o.flac",
@@ -221,7 +221,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/na-s/sonic:tabla_na_s.wav": {
+   "strokes/na-s/sonic-tabla_na_s.wav": {
     "in": [
      [
       "sonic:tabla_na_s.flac",
@@ -235,7 +235,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/tun/sonic:tabla_tun1.wav": {
+   "strokes/tun/sonic-tabla_tun1.wav": {
     "in": [
      [
       "sonic:tabla_tun1.flac",
@@ -249,7 +249,7 @@
     "fadeOut": 13230,
     "mono": true
    },
-   "strokes/tun/sonic:tabla_tun2.wav": {
+   "strokes/tun/sonic-tabla_tun2.wav": {
     "in": [
      [
       "sonic:tabla_tun2.flac",
@@ -263,7 +263,7 @@
     "fadeOut": 13230,
     "mono": true
    },
-   "strokes/tun/sonic:tabla_tun3.wav": {
+   "strokes/tun/sonic-tabla_tun3.wav": {
     "in": [
      [
       "sonic:tabla_tun3.flac",
@@ -277,7 +277,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/te/sonic:tabla_te1.wav": {
+   "strokes/te/sonic-tabla_te1.wav": {
     "in": [
      [
       "sonic:tabla_te1.flac",
@@ -291,7 +291,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/te/sonic:tabla_te2.wav": {
+   "strokes/te/sonic-tabla_te2.wav": {
     "in": [
      [
       "sonic:tabla_te2.flac",
@@ -305,7 +305,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/te-m/sonic:tabla_te_m.wav": {
+   "strokes/te-m/sonic-tabla_te_m.wav": {
     "in": [
      [
       "sonic:tabla_te_m.flac",
@@ -319,7 +319,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/te-ne/sonic:tabla_te_ne.wav": {
+   "strokes/te-ne/sonic-tabla_te_ne.wav": {
     "in": [
      [
       "sonic:tabla_te_ne.flac",
@@ -333,7 +333,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/re/sonic:tabla_re.wav": {
+   "strokes/re/sonic-tabla_re.wav": {
     "in": [
      [
       "sonic:tabla_re.flac",
@@ -347,7 +347,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/tas/sonic:tabla_tas1.wav": {
+   "strokes/tas/sonic-tabla_tas1.wav": {
     "in": [
      [
       "sonic:tabla_tas1.flac",
@@ -361,7 +361,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/tas/sonic:tabla_tas2.wav": {
+   "strokes/tas/sonic-tabla_tas2.wav": {
     "in": [
      [
       "sonic:tabla_tas2.flac",
@@ -375,7 +375,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/tas/sonic:tabla_tas3.wav": {
+   "strokes/tas/sonic-tabla_tas3.wav": {
     "in": [
      [
       "sonic:tabla_tas3.flac",
@@ -389,7 +389,7 @@
     "fadeOut": 13230,
     "mono": true
    },
-   "strokes/ke/sonic:tabla_ke1.wav": {
+   "strokes/ke/sonic-tabla_ke1.wav": {
     "in": [
      [
       "sonic:tabla_ke1.flac",
@@ -403,7 +403,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ke/sonic:tabla_ke2.wav": {
+   "strokes/ke/sonic-tabla_ke2.wav": {
     "in": [
      [
       "sonic:tabla_ke2.flac",
@@ -417,7 +417,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ke/sonic:tabla_ke3.wav": {
+   "strokes/ke/sonic-tabla_ke3.wav": {
     "in": [
      [
       "sonic:tabla_ke3.flac",
@@ -431,7 +431,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe1.wav": {
+   "strokes/ghe/sonic-tabla_ghe1.wav": {
     "in": [
      [
       "sonic:tabla_ghe1.flac",
@@ -445,7 +445,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe2.wav": {
+   "strokes/ghe/sonic-tabla_ghe2.wav": {
     "in": [
      [
       "sonic:tabla_ghe2.flac",
@@ -459,7 +459,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe3.wav": {
+   "strokes/ghe/sonic-tabla_ghe3.wav": {
     "in": [
      [
       "sonic:tabla_ghe3.flac",
@@ -473,7 +473,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe4.wav": {
+   "strokes/ghe/sonic-tabla_ghe4.wav": {
     "in": [
      [
       "sonic:tabla_ghe4.flac",
@@ -487,7 +487,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe5.wav": {
+   "strokes/ghe/sonic-tabla_ghe5.wav": {
     "in": [
      [
       "sonic:tabla_ghe5.flac",
@@ -501,7 +501,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe6.wav": {
+   "strokes/ghe/sonic-tabla_ghe6.wav": {
     "in": [
      [
       "sonic:tabla_ghe6.flac",
@@ -515,7 +515,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe7.wav": {
+   "strokes/ghe/sonic-tabla_ghe7.wav": {
     "in": [
      [
       "sonic:tabla_ghe7.flac",
@@ -529,7 +529,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/ghe/sonic:tabla_ghe8.wav": {
+   "strokes/ghe/sonic-tabla_ghe8.wav": {
     "in": [
      [
       "sonic:tabla_ghe8.flac",
@@ -543,7 +543,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "strokes/dhec/sonic:tabla_dhec.wav": {
+   "strokes/dhec/sonic-tabla_dhec.wav": {
     "in": [
      [
       "sonic:tabla_dhec.flac",
@@ -575,7 +575,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "tabla/dha/mihir:Dha.wav",
+     "file": "tabla/dha/mihir-Dha.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -590,7 +590,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/dhin/mihir:Dhin.wav",
+     "file": "tabla/dhin/mihir-Dhin.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -605,7 +605,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/ge/mihir:Ge.wav",
+     "file": "tabla/ge/mihir-Ge.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -620,7 +620,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/ke/mihir:Ke.wav",
+     "file": "tabla/ke/mihir-Ke.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -635,7 +635,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/na/mihir:Na.wav",
+     "file": "tabla/na/mihir-Na.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -650,7 +650,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/re/mihir:Re.wav",
+     "file": "tabla/re/mihir-Re.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -665,7 +665,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/ta/mihir:Ta.wav",
+     "file": "tabla/ta/mihir-Ta.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -680,7 +680,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/te/mihir:Te.wav",
+     "file": "tabla/te/mihir-Te.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -695,7 +695,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/tin/mihir:Tin.wav",
+     "file": "tabla/tin/mihir-Tin.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -710,7 +710,7 @@
      "rr": 1
     },
     {
-     "file": "tabla/tu/mihir:Tu.wav",
+     "file": "tabla/tu/mihir-Tu.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -782,7 +782,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "strokes/na/sonic:tabla_na.wav",
+     "file": "strokes/na/sonic-tabla_na.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -797,7 +797,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/na-open/sonic:tabla_na_o.wav",
+     "file": "strokes/na-open/sonic-tabla_na_o.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -812,7 +812,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/na-s/sonic:tabla_na_s.wav",
+     "file": "strokes/na-s/sonic-tabla_na_s.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -827,7 +827,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/tun/sonic:tabla_tun1.wav",
+     "file": "strokes/tun/sonic-tabla_tun1.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -842,7 +842,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/tun/sonic:tabla_tun2.wav",
+     "file": "strokes/tun/sonic-tabla_tun2.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -857,7 +857,7 @@
      "rr": 2
     },
     {
-     "file": "strokes/tun/sonic:tabla_tun3.wav",
+     "file": "strokes/tun/sonic-tabla_tun3.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -872,7 +872,7 @@
      "rr": 3
     },
     {
-     "file": "strokes/te/sonic:tabla_te1.wav",
+     "file": "strokes/te/sonic-tabla_te1.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -887,7 +887,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/te/sonic:tabla_te2.wav",
+     "file": "strokes/te/sonic-tabla_te2.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -902,7 +902,7 @@
      "rr": 2
     },
     {
-     "file": "strokes/te-m/sonic:tabla_te_m.wav",
+     "file": "strokes/te-m/sonic-tabla_te_m.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -917,7 +917,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/te-ne/sonic:tabla_te_ne.wav",
+     "file": "strokes/te-ne/sonic-tabla_te_ne.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -932,7 +932,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/re/sonic:tabla_re.wav",
+     "file": "strokes/re/sonic-tabla_re.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -947,7 +947,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/tas/sonic:tabla_tas1.wav",
+     "file": "strokes/tas/sonic-tabla_tas1.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -962,7 +962,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/tas/sonic:tabla_tas2.wav",
+     "file": "strokes/tas/sonic-tabla_tas2.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -977,7 +977,7 @@
      "rr": 2
     },
     {
-     "file": "strokes/tas/sonic:tabla_tas3.wav",
+     "file": "strokes/tas/sonic-tabla_tas3.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -992,7 +992,7 @@
      "rr": 3
     },
     {
-     "file": "strokes/ke/sonic:tabla_ke1.wav",
+     "file": "strokes/ke/sonic-tabla_ke1.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -1007,7 +1007,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/ke/sonic:tabla_ke2.wav",
+     "file": "strokes/ke/sonic-tabla_ke2.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -1022,7 +1022,7 @@
      "rr": 2
     },
     {
-     "file": "strokes/ke/sonic:tabla_ke3.wav",
+     "file": "strokes/ke/sonic-tabla_ke3.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -1037,7 +1037,7 @@
      "rr": 3
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe1.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe1.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1052,7 +1052,7 @@
      "rr": 1
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe2.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe2.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1067,7 +1067,7 @@
      "rr": 2
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe3.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe3.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1082,7 +1082,7 @@
      "rr": 3
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe4.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe4.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1097,7 +1097,7 @@
      "rr": 4
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe5.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe5.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1112,7 +1112,7 @@
      "rr": 5
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe6.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe6.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1127,7 +1127,7 @@
      "rr": 6
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe7.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe7.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1142,7 +1142,7 @@
      "rr": 7
     },
     {
-     "file": "strokes/ghe/sonic:tabla_ghe8.wav",
+     "file": "strokes/ghe/sonic-tabla_ghe8.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -1157,7 +1157,7 @@
      "rr": 8
     },
     {
-     "file": "strokes/dhec/sonic:tabla_dhec.wav",
+     "file": "strokes/dhec/sonic-tabla_dhec.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,

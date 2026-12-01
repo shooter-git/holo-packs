@@ -17,6 +17,7 @@
 // trimmed and faded copies, which is how a FLAC library becomes the WAVs a render reads).
 import { basename, extname } from 'node:path';
 import { holo } from './holo.mjs';
+import { portableName, refuseUnportable } from './names.mjs';
 import {
   loudness,
   makeFiles,
@@ -357,7 +358,7 @@ export async function buildInstruments(spec) {
       if (inst.mics) {
         // the hit's microphones: each a file of its own, at the hit's velocities and level
         const named = s.file ?? inputsOf(s)[0][0];
-        const stem = basename(named.slice(named.indexOf(':') + 1), extname(named));
+        const stem = portableName(basename(named.slice(named.indexOf(':') + 1), extname(named)));
         for (const mic of inst.mics) {
           const mm = s.micM[mic.id];
           const file = `${mic.folder ?? `${inst.folder ?? inst.name}/${mic.id}`}/${stem}.wav`;
@@ -403,7 +404,7 @@ export async function buildInstruments(spec) {
       } else {
         const folder = inst.folder ?? inst.name;
         const named = s.file ?? s.download ?? inputsOf(s)[0][0];
-        const stem = basename(named.slice(named.indexOf(':') + 1), extname(named));
+        const stem = portableName(basename(named.slice(named.indexOf(':') + 1), extname(named)));
         // `out`: the file's own path (a kit piece's folder names it on its pad)
         file = s.out ?? `${folder}/${stem}.wav`;
         const recipe = {
@@ -489,6 +490,8 @@ export async function buildInstruments(spec) {
     const { writeFileSync } = await import('node:fs');
     const { join } = await import('node:path');
     const { formatChecksums, root } = await checksumTools();
+    // a library's own files keep its names: one not every computer keeps is made instead (mode 'mix')
+    refuseUnportable(pack, 'writing the checksums of');
     writeFileSync(join(root, 'packs', spec.id, 'files.sha256'), formatChecksums(sums));
     pack.bytes = bytes;
   } else {
@@ -650,6 +653,13 @@ export async function programSamples(lib, path, { tag, keep, base, shift, as, at
 }
 
 /**
+ * A take's file name, from its download's: the name in its folder without its extension, any computer
+ * keeps ("sonic:tabla_na.flac", a download with no folder, is "sonic-tabla_na": a ":" would make a
+ * Windows stream, lost on any copy).
+ */
+const takeStem = (download) => portableName(download.slice(download.lastIndexOf('/') + 1).replace(/\.[^.]+$/, ''));
+
+/**
  * A set of hand percussion on pads (a tabla's strokes, a gamelan's gongs): each piece on its own key
  * from `first`, rows of four, its recordings made into `<folder>/<piece>/` so its pad's name is its
  * piece's. `pieces`: [piece, title, takes], each take { download, layer, rr }.
@@ -661,7 +671,7 @@ export function padSet(folder, pieces, first = 36) {
     const key = first + i;
     pads.push({ key, name: title });
     takes.forEach((t, n) => {
-      const stem = t.download.slice(t.download.lastIndexOf('/') + 1).replace(/\.[^.]+$/, '');
+      const stem = takeStem(t.download);
       samples.push({ ...t, out: `${folder}/${piece}/${stem}.wav`, root: key, lo: key, hi: key, layer: t.layer ?? 1, rr: t.rr ?? n + 1 });
     });
   });
@@ -707,7 +717,7 @@ export function kitSet(folder, pieces) {
   for (const [piece, title, keys, takes, extra = {}] of pieces) {
     pads.push({ key: keys[0], name: title });
     takes.forEach((t, n) => {
-      const stem = t.download.slice(t.download.lastIndexOf('/') + 1).replace(/\.[^.]+$/, '');
+      const stem = takeStem(t.download);
       for (const key of keys)
         samples.push({ ...t, ...extra, out: `${folder}/${piece}/${stem}.wav`, root: key, lo: key, hi: key, layer: t.layer ?? 1, rr: t.rr ?? n + 1 });
     });

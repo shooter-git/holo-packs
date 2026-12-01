@@ -651,7 +651,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/gong/akito:gong.wav": {
+   "gongs/gong/akito-gong.wav": {
     "in": [
      [
       "akito:gong.wav",
@@ -665,7 +665,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempur/akito:kempur.wav": {
+   "gongs/kempur/akito-kempur.wav": {
     "in": [
      [
       "akito:kempur.wav",
@@ -679,7 +679,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempur-2/akito:kempur2.wav": {
+   "gongs/kempur-2/akito-kempur2.wav": {
     "in": [
      [
       "akito:kempur2.wav",
@@ -693,7 +693,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kemong/akito:kemong.wav": {
+   "gongs/kemong/akito-kemong.wav": {
     "in": [
      [
       "akito:kemong.wav",
@@ -707,7 +707,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempli/akito:kempli.wav": {
+   "gongs/kempli/akito-kempli.wav": {
     "in": [
      [
       "akito:kempli.wav",
@@ -1444,7 +1444,7 @@
    "offTime": 0.15,
    "zones": [
     {
-     "file": "gongs/gong/akito:gong.wav",
+     "file": "gongs/gong/akito-gong.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -1459,7 +1459,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempur/akito:kempur.wav",
+     "file": "gongs/kempur/akito-kempur.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -1474,7 +1474,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempur-2/akito:kempur2.wav",
+     "file": "gongs/kempur-2/akito-kempur2.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -1489,7 +1489,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kemong/akito:kemong.wav",
+     "file": "gongs/kemong/akito-kemong.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -1504,7 +1504,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempli/akito:kempli.wav",
+     "file": "gongs/kempli/akito-kempli.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,

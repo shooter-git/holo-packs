@@ -10,6 +10,7 @@ import { dirname, join } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { holo, repo } from './holo.mjs';
+import { refuseUnportable } from './names.mjs';
 import { refusePrivate } from './private.mjs';
 
 const { decodeInput, mixArchive, mixExtension, mixFile, mixUrl } = await holo('packages/music/src/mix.ts');
@@ -393,6 +394,8 @@ export function widestRange(levelSets) {
 /** The pack's map, written as the others are (one space indent, its size after its credit). */
 export function writeManifest(pack) {
   refusePrivate(pack, 'writing the map of');
+  // every file named so any computer keeps it (a ":" is a stream on Windows, lost on any copy)
+  refuseUnportable(pack, 'writing the map of');
   const file = join(root, 'packs', pack.id, 'pack.json');
   mkdirSync(dirname(file), { recursive: true });
   const { format, version, id, name, license, credit, bytes, ...rest } = pack;
@@ -408,6 +411,7 @@ export function writeManifest(pack) {
  */
 export async function makeFiles(pack, downloads, out) {
   refusePrivate(pack, 'making the files of');
+  refuseUnportable(pack, 'making the files of');
   const source = pack.source;
   const sums = {};
   const paths = Object.keys(source.files).sort();

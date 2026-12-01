@@ -19,7 +19,7 @@
   },
   "bits": 24,
   "files": {
-   "bells/bell-1/vcsl:HB_1.wav": {
+   "bells/bell-1/vcsl-HB_1.wav": {
     "in": [
      [
       "vcsl:HB_1.wav",
@@ -32,7 +32,7 @@
     "fadeIn": 0,
     "fadeOut": 21168
    },
-   "bells/bell-2/vcsl:HB_2.wav": {
+   "bells/bell-2/vcsl-HB_2.wav": {
     "in": [
      [
       "vcsl:HB_2.wav",
@@ -45,7 +45,7 @@
     "fadeIn": 0,
     "fadeOut": 12348
    },
-   "bells/bell-3/vcsl:HB_3.wav": {
+   "bells/bell-3/vcsl-HB_3.wav": {
     "in": [
      [
       "vcsl:HB_3.wav",
@@ -76,7 +76,7 @@
    "offTime": 0.15,
    "zones": [
     {
-     "file": "bells/bell-1/vcsl:HB_1.wav",
+     "file": "bells/bell-1/vcsl-HB_1.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -91,7 +91,7 @@
      "rr": 1
     },
     {
-     "file": "bells/bell-2/vcsl:HB_2.wav",
+     "file": "bells/bell-2/vcsl-HB_2.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -106,7 +106,7 @@
      "rr": 1
     },
     {
-     "file": "bells/bell-3/vcsl:HB_3.wav",
+     "file": "bells/bell-3/vcsl-HB_3.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,

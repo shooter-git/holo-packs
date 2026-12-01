@@ -34,7 +34,7 @@
   },
   "bits": 16,
   "files": {
-   "kit/crash/sp:drum_splash_soft.wav": {
+   "kit/crash/sp-drum_splash_soft.wav": {
     "in": [
      [
       "sp:drum_splash_soft.flac",
@@ -51,7 +51,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/ride/sp:ride_via.wav": {
+   "kit/ride/sp-ride_via.wav": {
     "in": [
      [
       "sp:ride_via.flac",
@@ -85,7 +85,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/hat-closed/sp:hat_tap.wav": {
+   "kit/hat-closed/sp-hat_tap.wav": {
     "in": [
      [
       "sp:hat_tap.flac",
@@ -153,7 +153,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/hat-pedal/sp:hat_snap.wav": {
+   "kit/hat-pedal/sp-hat_snap.wav": {
     "in": [
      [
       "sp:hat_snap.flac",
@@ -187,7 +187,7 @@
     "fadeOut": 13230,
     "rate": 44100
    },
-   "kit/sidestick/sp:elec_tick.wav": {
+   "kit/sidestick/sp-elec_tick.wav": {
     "in": [
      [
       "sp:elec_tick.flac",
@@ -204,7 +204,7 @@
     "fadeOut": 385,
     "rate": 44100
    },
-   "kit/snare/sp:sn_dub.wav": {
+   "kit/snare/sp-sn_dub.wav": {
     "in": [
      [
       "sp:sn_dub.flac",
@@ -221,7 +221,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/kick/sp:bd_fat.wav": {
+   "kit/kick/sp-bd_fat.wav": {
     "in": [
      [
       "sp:bd_fat.flac",
@@ -272,7 +272,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/cowbell/sp:drum_cowbell.wav": {
+   "kit/cowbell/sp-drum_cowbell.wav": {
     "in": [
      [
       "sp:drum_cowbell.flac",
@@ -306,7 +306,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/snap/sp:perc_snap.wav": {
+   "kit/snap/sp-perc_snap.wav": {
     "in": [
      [
       "sp:perc_snap.flac",
@@ -323,7 +323,7 @@
     "fadeOut": 441,
     "rate": 44100
    },
-   "kit/vinyl-hiss/sp:vinyl_hiss.wav": {
+   "kit/vinyl-hiss/sp-vinyl_hiss.wav": {
     "in": [
      [
       "sp:vinyl_hiss.flac",
@@ -379,7 +379,7 @@
      "rr": 1
     },
     {
-     "file": "kit/kick/sp:bd_fat.wav",
+     "file": "kit/kick/sp-bd_fat.wav",
      "root": 35,
      "lo": 35,
      "hi": 35,
@@ -394,7 +394,7 @@
      "rr": 1
     },
     {
-     "file": "kit/kick/sp:bd_fat.wav",
+     "file": "kit/kick/sp-bd_fat.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -409,7 +409,7 @@
      "rr": 1
     },
     {
-     "file": "kit/sidestick/sp:elec_tick.wav",
+     "file": "kit/sidestick/sp-elec_tick.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -424,7 +424,7 @@
      "rr": 1
     },
     {
-     "file": "kit/snare/sp:sn_dub.wav",
+     "file": "kit/snare/sp-sn_dub.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -484,7 +484,7 @@
      "rr": 1
     },
     {
-     "file": "kit/hat-closed/sp:hat_tap.wav",
+     "file": "kit/hat-closed/sp-hat_tap.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -500,7 +500,7 @@
      "group": 1
     },
     {
-     "file": "kit/hat-pedal/sp:hat_snap.wav",
+     "file": "kit/hat-pedal/sp-hat_snap.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -563,7 +563,7 @@
      "rr": 1
     },
     {
-     "file": "kit/crash/sp:drum_splash_soft.wav",
+     "file": "kit/crash/sp-drum_splash_soft.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -578,7 +578,7 @@
      "rr": 1
     },
     {
-     "file": "kit/ride/sp:ride_via.wav",
+     "file": "kit/ride/sp-ride_via.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -593,7 +593,7 @@
      "rr": 1
     },
     {
-     "file": "kit/snap/sp:perc_snap.wav",
+     "file": "kit/snap/sp-perc_snap.wav",
      "root": 54,
      "lo": 54,
      "hi": 54,
@@ -608,7 +608,7 @@
      "rr": 1
     },
     {
-     "file": "kit/cowbell/sp:drum_cowbell.wav",
+     "file": "kit/cowbell/sp-drum_cowbell.wav",
      "root": 56,
      "lo": 56,
      "hi": 56,
@@ -623,7 +623,7 @@
      "rr": 1
     },
     {
-     "file": "kit/vinyl-hiss/sp:vinyl_hiss.wav",
+     "file": "kit/vinyl-hiss/sp-vinyl_hiss.wav",
      "root": 60,
      "lo": 60,
      "hi": 60,
