@@ -18,9 +18,13 @@
 // - A multi-microphone instrument's microphones are well formed, and every hit has one zone a
 //   microphone, all of them alike but for their file, microphone and pan (they sound as one hit).
 // - No pack is someone's own (imported from their files, or made from files only they have).
+// - Every file it names is one any computer keeps (tools/names.mjs): no : * ? " < > | \ or control
+//   character, no part ending in a dot or a space or named as a Windows device, none over 255 bytes, and
+//   no two the same once case is folded and Unicode normalized.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { holo, repo } from './holo.mjs';
+import { nameProblems, packNames } from './names.mjs';
 import { privateReason } from './private.mjs';
 import { FREE, LICENSES } from './readme.mjs';
 
@@ -161,9 +165,10 @@ for (const id of readdirSync(packsDir).sort()) {
       fail('it has no instruments, no spaces and no sounds');
     await checkPalette(id, pack, fail);
 
-    // every file it names, pinned by checksum
+    // every file it names, pinned by checksum, and named so any computer keeps it
     try {
       const sums = parseChecksums(readFileSync(sumsFile, 'utf8'));
+      for (const p of nameProblems([...packNames(pack), ...Object.keys(sums)])) fail(p);
       pinPack(pack, sums);
       const named = new Set(packPaths(pack));
       const extra = Object.keys(sums).filter((p) => !named.has(p));

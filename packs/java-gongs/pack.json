@@ -30,7 +30,7 @@
   },
   "bits": 16,
   "files": {
-   "gongs/gong-ageng-1/nils:GongAgeng90.wav": {
+   "gongs/gong-ageng-1/nils-GongAgeng90.wav": {
     "in": [
      [
       "nils:GongAgeng90.wav",
@@ -44,7 +44,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/gong-ageng-2/nils:GongAgeng91.wav": {
+   "gongs/gong-ageng-2/nils-GongAgeng91.wav": {
     "in": [
      [
       "nils:GongAgeng91.wav",
@@ -58,7 +58,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/gong-kemodhong/nils:GongKemadhong90.wav": {
+   "gongs/gong-kemodhong/nils-GongKemadhong90.wav": {
     "in": [
      [
       "nils:GongKemadhong90.wav",
@@ -72,7 +72,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempul-1/nils:KempulGong90.wav": {
+   "gongs/kempul-1/nils-KempulGong90.wav": {
     "in": [
      [
       "nils:KempulGong90.wav",
@@ -86,7 +86,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempul-2/nils:KempulGong91.wav": {
+   "gongs/kempul-2/nils-KempulGong91.wav": {
     "in": [
      [
       "nils:KempulGong91.wav",
@@ -100,7 +100,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempul-3/nils:KempulGong92.wav": {
+   "gongs/kempul-3/nils-KempulGong92.wav": {
     "in": [
      [
       "nils:KempulGong92.wav",
@@ -114,7 +114,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempul-4/nils:KempulGong93.wav": {
+   "gongs/kempul-4/nils-KempulGong93.wav": {
     "in": [
      [
       "nils:KempulGong93.wav",
@@ -128,7 +128,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempul-5/nils:KempulGong94.wav": {
+   "gongs/kempul-5/nils-KempulGong94.wav": {
     "in": [
      [
       "nils:KempulGong94.wav",
@@ -142,7 +142,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kempul-6/nils:KempulGong6.wav": {
+   "gongs/kempul-6/nils-KempulGong6.wav": {
     "in": [
      [
       "nils:KempulGong6.wav",
@@ -156,7 +156,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kenong-1/nils:Kenong90.wav": {
+   "gongs/kenong-1/nils-Kenong90.wav": {
     "in": [
      [
       "nils:Kenong90.wav",
@@ -170,7 +170,7 @@
     "fadeOut": 52038,
     "mono": true
    },
-   "gongs/kenong-2/nils:Kenong91.wav": {
+   "gongs/kenong-2/nils-Kenong91.wav": {
     "in": [
      [
       "nils:Kenong91.wav",
@@ -184,7 +184,7 @@
     "fadeOut": 61740,
     "mono": true
    },
-   "gongs/kenong-3/nils:Kenong92.wav": {
+   "gongs/kenong-3/nils-Kenong92.wav": {
     "in": [
      [
       "nils:Kenong92.wav",
@@ -198,7 +198,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "gongs/kenong-4/nils:Kenong93.wav": {
+   "gongs/kenong-4/nils-Kenong93.wav": {
     "in": [
      [
       "nils:Kenong93.wav",
@@ -212,7 +212,7 @@
     "fadeOut": 51156,
     "mono": true
    },
-   "gongs/kenong-5/nils:Kenong94.wav": {
+   "gongs/kenong-5/nils-Kenong94.wav": {
     "in": [
      [
       "nils:Kenong94.wav",
@@ -244,7 +244,7 @@
    "offTime": 0.2,
    "zones": [
     {
-     "file": "gongs/gong-ageng-1/nils:GongAgeng90.wav",
+     "file": "gongs/gong-ageng-1/nils-GongAgeng90.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -259,7 +259,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/gong-ageng-2/nils:GongAgeng91.wav",
+     "file": "gongs/gong-ageng-2/nils-GongAgeng91.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -274,7 +274,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/gong-kemodhong/nils:GongKemadhong90.wav",
+     "file": "gongs/gong-kemodhong/nils-GongKemadhong90.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -289,7 +289,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempul-1/nils:KempulGong90.wav",
+     "file": "gongs/kempul-1/nils-KempulGong90.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -304,7 +304,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempul-2/nils:KempulGong91.wav",
+     "file": "gongs/kempul-2/nils-KempulGong91.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -319,7 +319,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempul-3/nils:KempulGong92.wav",
+     "file": "gongs/kempul-3/nils-KempulGong92.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -334,7 +334,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempul-4/nils:KempulGong93.wav",
+     "file": "gongs/kempul-4/nils-KempulGong93.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -349,7 +349,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempul-5/nils:KempulGong94.wav",
+     "file": "gongs/kempul-5/nils-KempulGong94.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -364,7 +364,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kempul-6/nils:KempulGong6.wav",
+     "file": "gongs/kempul-6/nils-KempulGong6.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -379,7 +379,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kenong-1/nils:Kenong90.wav",
+     "file": "gongs/kenong-1/nils-Kenong90.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -394,7 +394,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kenong-2/nils:Kenong91.wav",
+     "file": "gongs/kenong-2/nils-Kenong91.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -409,7 +409,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kenong-3/nils:Kenong92.wav",
+     "file": "gongs/kenong-3/nils-Kenong92.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -424,7 +424,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kenong-4/nils:Kenong93.wav",
+     "file": "gongs/kenong-4/nils-Kenong93.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -439,7 +439,7 @@
      "rr": 1
     },
     {
-     "file": "gongs/kenong-5/nils:Kenong94.wav",
+     "file": "gongs/kenong-5/nils-Kenong94.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,

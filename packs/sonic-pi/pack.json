@@ -192,7 +192,7 @@
   },
   "bits": 24,
   "files": {
-   "kicks/ada/sp:bd_ada.wav": {
+   "kicks/ada/sp-bd_ada.wav": {
     "in": [
      [
       "sp:bd_ada.flac",
@@ -206,7 +206,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/boom/sp:bd_boom.wav": {
+   "kicks/boom/sp-bd_boom.wav": {
     "in": [
      [
       "sp:bd_boom.flac",
@@ -219,7 +219,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/chip/sp:bd_chip.wav": {
+   "kicks/chip/sp-bd_chip.wav": {
     "in": [
      [
       "sp:bd_chip.flac",
@@ -232,7 +232,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/fat/sp:bd_fat.wav": {
+   "kicks/fat/sp-bd_fat.wav": {
     "in": [
      [
       "sp:bd_fat.flac",
@@ -246,7 +246,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/gas/sp:bd_gas.wav": {
+   "kicks/gas/sp-bd_gas.wav": {
     "in": [
      [
       "sp:bd_gas.flac",
@@ -260,7 +260,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/haus/sp:bd_haus.wav": {
+   "kicks/haus/sp-bd_haus.wav": {
     "in": [
      [
       "sp:bd_haus.flac",
@@ -273,7 +273,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/jazz/sp:bd_jazz.wav": {
+   "kicks/jazz/sp-bd_jazz.wav": {
     "in": [
      [
       "sp:bd_jazz.flac",
@@ -286,7 +286,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/klub/sp:bd_klub.wav": {
+   "kicks/klub/sp-bd_klub.wav": {
     "in": [
      [
       "sp:bd_klub.flac",
@@ -299,7 +299,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/mehackit/sp:bd_mehackit.wav": {
+   "kicks/mehackit/sp-bd_mehackit.wav": {
     "in": [
      [
       "sp:bd_mehackit.flac",
@@ -312,7 +312,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/pure/sp:bd_pure.wav": {
+   "kicks/pure/sp-bd_pure.wav": {
     "in": [
      [
       "sp:bd_pure.flac",
@@ -326,7 +326,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/sone/sp:bd_sone.wav": {
+   "kicks/sone/sp-bd_sone.wav": {
     "in": [
      [
       "sp:bd_sone.flac",
@@ -339,7 +339,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/tek/sp:bd_tek.wav": {
+   "kicks/tek/sp-bd_tek.wav": {
     "in": [
      [
       "sp:bd_tek.flac",
@@ -352,7 +352,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/zome/sp:bd_zome.wav": {
+   "kicks/zome/sp-bd_zome.wav": {
     "in": [
      [
       "sp:bd_zome.flac",
@@ -365,7 +365,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/zum/sp:bd_zum.wav": {
+   "kicks/zum/sp-bd_zum.wav": {
     "in": [
      [
       "sp:bd_zum.flac",
@@ -378,7 +378,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/bass-hard/sp:drum_bass_hard.wav": {
+   "kicks/bass-hard/sp-drum_bass_hard.wav": {
     "in": [
      [
       "sp:drum_bass_hard.flac",
@@ -392,7 +392,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/bass-soft/sp:drum_bass_soft.wav": {
+   "kicks/bass-soft/sp-drum_bass_soft.wav": {
     "in": [
      [
       "sp:drum_bass_soft.flac",
@@ -406,7 +406,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/heavy-kick/sp:drum_heavy_kick.wav": {
+   "kicks/heavy-kick/sp-drum_heavy_kick.wav": {
     "in": [
      [
       "sp:drum_heavy_kick.flac",
@@ -420,7 +420,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "kicks/hollow-kick/sp:elec_hollow_kick.wav": {
+   "kicks/hollow-kick/sp-elec_hollow_kick.wav": {
     "in": [
      [
       "sp:elec_hollow_kick.flac",
@@ -433,7 +433,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "kicks/soft-kick/sp:elec_soft_kick.wav": {
+   "kicks/soft-kick/sp-elec_soft_kick.wav": {
     "in": [
      [
       "sp:elec_soft_kick.flac",
@@ -446,7 +446,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "snares/dub/sp:sn_dub.wav": {
+   "snares/dub/sp-sn_dub.wav": {
     "in": [
      [
       "sp:sn_dub.flac",
@@ -459,7 +459,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "snares/dolf/sp:sn_dolf.wav": {
+   "snares/dolf/sp-sn_dolf.wav": {
     "in": [
      [
       "sp:sn_dolf.flac",
@@ -472,7 +472,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "snares/generic/sp:sn_generic.wav": {
+   "snares/generic/sp-sn_generic.wav": {
     "in": [
      [
       "sp:sn_generic.flac",
@@ -485,7 +485,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "snares/zome/sp:sn_zome.wav": {
+   "snares/zome/sp-sn_zome.wav": {
     "in": [
      [
       "sp:sn_zome.flac",
@@ -498,7 +498,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "snares/snare-hard/sp:drum_snare_hard.wav": {
+   "snares/snare-hard/sp-drum_snare_hard.wav": {
     "in": [
      [
       "sp:drum_snare_hard.flac",
@@ -512,7 +512,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/snare-soft/sp:drum_snare_soft.wav": {
+   "snares/snare-soft/sp-drum_snare_soft.wav": {
     "in": [
      [
       "sp:drum_snare_soft.flac",
@@ -526,7 +526,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/roll/sp:drum_roll.wav": {
+   "snares/roll/sp-drum_roll.wav": {
     "in": [
      [
       "sp:drum_roll.flac",
@@ -540,7 +540,7 @@
     "fadeOut": 8820,
     "mono": true
    },
-   "snares/snare/sp:elec_snare.wav": {
+   "snares/snare/sp-elec_snare.wav": {
     "in": [
      [
       "sp:elec_snare.flac",
@@ -554,7 +554,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/hi-snare/sp:elec_hi_snare.wav": {
+   "snares/hi-snare/sp-elec_hi_snare.wav": {
     "in": [
      [
       "sp:elec_hi_snare.flac",
@@ -568,7 +568,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/mid-snare/sp:elec_mid_snare.wav": {
+   "snares/mid-snare/sp-elec_mid_snare.wav": {
     "in": [
      [
       "sp:elec_mid_snare.flac",
@@ -582,7 +582,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/lo-snare/sp:elec_lo_snare.wav": {
+   "snares/lo-snare/sp-elec_lo_snare.wav": {
     "in": [
      [
       "sp:elec_lo_snare.flac",
@@ -596,7 +596,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/filt-snare/sp:elec_filt_snare.wav": {
+   "snares/filt-snare/sp-elec_filt_snare.wav": {
     "in": [
      [
       "sp:elec_filt_snare.flac",
@@ -610,7 +610,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "snares/snap/sp:perc_snap.wav": {
+   "snares/snap/sp-perc_snap.wav": {
     "in": [
      [
       "sp:perc_snap.flac",
@@ -623,7 +623,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "snares/snap2/sp:perc_snap2.wav": {
+   "snares/snap2/sp-perc_snap2.wav": {
     "in": [
      [
       "sp:perc_snap2.flac",
@@ -636,7 +636,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/bdu/sp:hat_bdu.wav": {
+   "hats/bdu/sp-hat_bdu.wav": {
     "in": [
      [
       "sp:hat_bdu.flac",
@@ -650,7 +650,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cab/sp:hat_cab.wav": {
+   "hats/cab/sp-hat_cab.wav": {
     "in": [
      [
       "sp:hat_cab.flac",
@@ -664,7 +664,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cats/sp:hat_cats.wav": {
+   "hats/cats/sp-hat_cats.wav": {
     "in": [
      [
       "sp:hat_cats.flac",
@@ -678,7 +678,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/gem/sp:hat_gem.wav": {
+   "hats/gem/sp-hat_gem.wav": {
     "in": [
      [
       "sp:hat_gem.flac",
@@ -691,7 +691,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/gnu/sp:hat_gnu.wav": {
+   "hats/gnu/sp-hat_gnu.wav": {
     "in": [
      [
       "sp:hat_gnu.flac",
@@ -704,7 +704,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/gump/sp:hat_gump.wav": {
+   "hats/gump/sp-hat_gump.wav": {
     "in": [
      [
       "sp:hat_gump.flac",
@@ -717,7 +717,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/hier/sp:hat_hier.wav": {
+   "hats/hier/sp-hat_hier.wav": {
     "in": [
      [
       "sp:hat_hier.flac",
@@ -731,7 +731,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/len/sp:hat_len.wav": {
+   "hats/len/sp-hat_len.wav": {
     "in": [
      [
       "sp:hat_len.flac",
@@ -744,7 +744,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/mess/sp:hat_mess.wav": {
+   "hats/mess/sp-hat_mess.wav": {
     "in": [
      [
       "sp:hat_mess.flac",
@@ -758,7 +758,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/metal/sp:hat_metal.wav": {
+   "hats/metal/sp-hat_metal.wav": {
     "in": [
      [
       "sp:hat_metal.flac",
@@ -771,7 +771,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "hats/noiz/sp:hat_noiz.wav": {
+   "hats/noiz/sp-hat_noiz.wav": {
     "in": [
      [
       "sp:hat_noiz.flac",
@@ -784,7 +784,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/psych/sp:hat_psych.wav": {
+   "hats/psych/sp-hat_psych.wav": {
     "in": [
      [
       "sp:hat_psych.flac",
@@ -798,7 +798,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/raw/sp:hat_raw.wav": {
+   "hats/raw/sp-hat_raw.wav": {
     "in": [
      [
       "sp:hat_raw.flac",
@@ -812,7 +812,7 @@
     "fadeOut": 960,
     "mono": true
    },
-   "hats/sci/sp:hat_sci.wav": {
+   "hats/sci/sp-hat_sci.wav": {
     "in": [
      [
       "sp:hat_sci.flac",
@@ -826,7 +826,7 @@
     "fadeOut": 1920,
     "mono": true
    },
-   "hats/snap/sp:hat_snap.wav": {
+   "hats/snap/sp-hat_snap.wav": {
     "in": [
      [
       "sp:hat_snap.flac",
@@ -839,7 +839,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/star/sp:hat_star.wav": {
+   "hats/star/sp-hat_star.wav": {
     "in": [
      [
       "sp:hat_star.flac",
@@ -853,7 +853,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/tap/sp:hat_tap.wav": {
+   "hats/tap/sp-hat_tap.wav": {
     "in": [
      [
       "sp:hat_tap.flac",
@@ -867,7 +867,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/yosh/sp:hat_yosh.wav": {
+   "hats/yosh/sp-hat_yosh.wav": {
     "in": [
      [
       "sp:hat_yosh.flac",
@@ -881,7 +881,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/zan/sp:hat_zan.wav": {
+   "hats/zan/sp-hat_zan.wav": {
     "in": [
      [
       "sp:hat_zan.flac",
@@ -895,7 +895,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/zap/sp:hat_zap.wav": {
+   "hats/zap/sp-hat_zap.wav": {
     "in": [
      [
       "sp:hat_zap.flac",
@@ -908,7 +908,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "hats/zild/sp:hat_zild.wav": {
+   "hats/zild/sp-hat_zild.wav": {
     "in": [
      [
       "sp:hat_zild.flac",
@@ -922,7 +922,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cymbal-closed/sp:drum_cymbal_closed.wav": {
+   "hats/cymbal-closed/sp-drum_cymbal_closed.wav": {
     "in": [
      [
       "sp:drum_cymbal_closed.flac",
@@ -936,7 +936,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cymbal-pedal/sp:drum_cymbal_pedal.wav": {
+   "hats/cymbal-pedal/sp-drum_cymbal_pedal.wav": {
     "in": [
      [
       "sp:drum_cymbal_pedal.flac",
@@ -950,7 +950,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cymbal-open/sp:drum_cymbal_open.wav": {
+   "hats/cymbal-open/sp-drum_cymbal_open.wav": {
     "in": [
      [
       "sp:drum_cymbal_open.flac",
@@ -964,7 +964,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cymbal-soft/sp:drum_cymbal_soft.wav": {
+   "hats/cymbal-soft/sp-drum_cymbal_soft.wav": {
     "in": [
      [
       "sp:drum_cymbal_soft.flac",
@@ -978,7 +978,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cymbal-hard/sp:drum_cymbal_hard.wav": {
+   "hats/cymbal-hard/sp-drum_cymbal_hard.wav": {
     "in": [
      [
       "sp:drum_cymbal_hard.flac",
@@ -992,7 +992,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/splash-soft/sp:drum_splash_soft.wav": {
+   "hats/splash-soft/sp-drum_splash_soft.wav": {
     "in": [
      [
       "sp:drum_splash_soft.flac",
@@ -1006,7 +1006,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/splash-hard/sp:drum_splash_hard.wav": {
+   "hats/splash-hard/sp-drum_splash_hard.wav": {
     "in": [
      [
       "sp:drum_splash_hard.flac",
@@ -1020,7 +1020,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/tri/sp:ride_tri.wav": {
+   "hats/tri/sp-ride_tri.wav": {
     "in": [
      [
       "sp:ride_tri.flac",
@@ -1034,7 +1034,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/via/sp:ride_via.wav": {
+   "hats/via/sp-ride_via.wav": {
     "in": [
      [
       "sp:ride_via.flac",
@@ -1048,7 +1048,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "hats/cymbal/sp:elec_cymbal.wav": {
+   "hats/cymbal/sp-elec_cymbal.wav": {
     "in": [
      [
       "sp:elec_cymbal.flac",
@@ -1062,7 +1062,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tom-lo-soft/sp:drum_tom_lo_soft.wav": {
+   "toms/tom-lo-soft/sp-drum_tom_lo_soft.wav": {
     "in": [
      [
       "sp:drum_tom_lo_soft.flac",
@@ -1076,7 +1076,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tom-lo-hard/sp:drum_tom_lo_hard.wav": {
+   "toms/tom-lo-hard/sp-drum_tom_lo_hard.wav": {
     "in": [
      [
       "sp:drum_tom_lo_hard.flac",
@@ -1090,7 +1090,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tom-mid-soft/sp:drum_tom_mid_soft.wav": {
+   "toms/tom-mid-soft/sp-drum_tom_mid_soft.wav": {
     "in": [
      [
       "sp:drum_tom_mid_soft.flac",
@@ -1104,7 +1104,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tom-mid-hard/sp:drum_tom_mid_hard.wav": {
+   "toms/tom-mid-hard/sp-drum_tom_mid_hard.wav": {
     "in": [
      [
       "sp:drum_tom_mid_hard.flac",
@@ -1118,7 +1118,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tom-hi-soft/sp:drum_tom_hi_soft.wav": {
+   "toms/tom-hi-soft/sp-drum_tom_hi_soft.wav": {
     "in": [
      [
       "sp:drum_tom_hi_soft.flac",
@@ -1132,7 +1132,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tom-hi-hard/sp:drum_tom_hi_hard.wav": {
+   "toms/tom-hi-hard/sp-drum_tom_hi_hard.wav": {
     "in": [
      [
       "sp:drum_tom_hi_hard.flac",
@@ -1146,7 +1146,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/cowbell/sp:drum_cowbell.wav": {
+   "toms/cowbell/sp-drum_cowbell.wav": {
     "in": [
      [
       "sp:drum_cowbell.flac",
@@ -1160,7 +1160,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/fuzz-tom/sp:elec_fuzz_tom.wav": {
+   "toms/fuzz-tom/sp-elec_fuzz_tom.wav": {
     "in": [
      [
       "sp:elec_fuzz_tom.flac",
@@ -1173,7 +1173,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "toms/wood/sp:elec_wood.wav": {
+   "toms/wood/sp-elec_wood.wav": {
     "in": [
      [
       "sp:elec_wood.flac",
@@ -1187,7 +1187,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/tick/sp:elec_tick.wav": {
+   "toms/tick/sp-elec_tick.wav": {
     "in": [
      [
       "sp:elec_tick.flac",
@@ -1200,7 +1200,7 @@
     "fadeIn": 0,
     "fadeOut": 343
    },
-   "toms/triangle/sp:elec_triangle.wav": {
+   "toms/triangle/sp-elec_triangle.wav": {
     "in": [
      [
       "sp:elec_triangle.flac",
@@ -1214,7 +1214,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/pop/sp:elec_pop.wav": {
+   "toms/pop/sp-elec_pop.wav": {
     "in": [
      [
       "sp:elec_pop.flac",
@@ -1228,7 +1228,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/bong/sp:elec_bong.wav": {
+   "toms/bong/sp-elec_bong.wav": {
     "in": [
      [
       "sp:elec_bong.flac",
@@ -1242,7 +1242,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "toms/perc-tap-1/sp:tbd_perc_tap_1.wav": {
+   "toms/perc-tap-1/sp-tbd_perc_tap_1.wav": {
     "in": [
      [
       "sp:tbd_perc_tap_1.flac",
@@ -1255,7 +1255,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "toms/perc-tap-2/sp:tbd_perc_tap_2.wav": {
+   "toms/perc-tap-2/sp-tbd_perc_tap_2.wav": {
     "in": [
      [
       "sp:tbd_perc_tap_2.flac",
@@ -1268,7 +1268,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "toms/perc-hat/sp:tbd_perc_hat.wav": {
+   "toms/perc-hat/sp-tbd_perc_hat.wav": {
     "in": [
      [
       "sp:tbd_perc_hat.flac",
@@ -1281,7 +1281,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "toms/perc-blip/sp:tbd_perc_blip.wav": {
+   "toms/perc-blip/sp-tbd_perc_blip.wav": {
     "in": [
      [
       "sp:tbd_perc_blip.flac",
@@ -1294,7 +1294,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/beep/sp:elec_beep.wav": {
+   "electronic/beep/sp-elec_beep.wav": {
     "in": [
      [
       "sp:elec_beep.flac",
@@ -1308,7 +1308,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "electronic/bell/sp:elec_bell.wav": {
+   "electronic/bell/sp-elec_bell.wav": {
     "in": [
      [
       "sp:elec_bell.flac",
@@ -1322,7 +1322,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "electronic/blip/sp:elec_blip.wav": {
+   "electronic/blip/sp-elec_blip.wav": {
     "in": [
      [
       "sp:elec_blip.flac",
@@ -1336,7 +1336,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "electronic/blip2/sp:elec_blip2.wav": {
+   "electronic/blip2/sp-elec_blip2.wav": {
     "in": [
      [
       "sp:elec_blip2.flac",
@@ -1350,7 +1350,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "electronic/blup/sp:elec_blup.wav": {
+   "electronic/blup/sp-elec_blup.wav": {
     "in": [
      [
       "sp:elec_blup.flac",
@@ -1363,7 +1363,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/chime/sp:elec_chime.wav": {
+   "electronic/chime/sp-elec_chime.wav": {
     "in": [
      [
       "sp:elec_chime.flac",
@@ -1377,7 +1377,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "electronic/flip/sp:elec_flip.wav": {
+   "electronic/flip/sp-elec_flip.wav": {
     "in": [
      [
       "sp:elec_flip.flac",
@@ -1390,7 +1390,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/ping/sp:elec_ping.wav": {
+   "electronic/ping/sp-elec_ping.wav": {
     "in": [
      [
       "sp:elec_ping.flac",
@@ -1404,7 +1404,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "electronic/plip/sp:elec_plip.wav": {
+   "electronic/plip/sp-elec_plip.wav": {
     "in": [
      [
       "sp:elec_plip.flac",
@@ -1417,7 +1417,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/twang/sp:elec_twang.wav": {
+   "electronic/twang/sp-elec_twang.wav": {
     "in": [
      [
       "sp:elec_twang.flac",
@@ -1430,7 +1430,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/twip/sp:elec_twip.wav": {
+   "electronic/twip/sp-elec_twip.wav": {
     "in": [
      [
       "sp:elec_twip.flac",
@@ -1443,7 +1443,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/glitch-perc1/sp:glitch_perc1.wav": {
+   "electronic/glitch-perc1/sp-glitch_perc1.wav": {
     "in": [
      [
       "sp:glitch_perc1.flac",
@@ -1456,7 +1456,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "electronic/glitch-perc2/sp:glitch_perc2.wav": {
+   "electronic/glitch-perc2/sp-glitch_perc2.wav": {
     "in": [
      [
       "sp:glitch_perc2.flac",
@@ -1469,7 +1469,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/glitch-perc3/sp:glitch_perc3.wav": {
+   "electronic/glitch-perc3/sp-glitch_perc3.wav": {
     "in": [
      [
       "sp:glitch_perc3.flac",
@@ -1482,7 +1482,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/glitch-perc4/sp:glitch_perc4.wav": {
+   "electronic/glitch-perc4/sp-glitch_perc4.wav": {
     "in": [
      [
       "sp:glitch_perc4.flac",
@@ -1495,7 +1495,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/glitch-perc5/sp:glitch_perc5.wav": {
+   "electronic/glitch-perc5/sp-glitch_perc5.wav": {
     "in": [
      [
       "sp:glitch_perc5.flac",
@@ -1508,7 +1508,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/glitch-robot1/sp:glitch_robot1.wav": {
+   "electronic/glitch-robot1/sp-glitch_robot1.wav": {
     "in": [
      [
       "sp:glitch_robot1.flac",
@@ -1521,7 +1521,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/glitch-robot2/sp:glitch_robot2.wav": {
+   "electronic/glitch-robot2/sp-glitch_robot2.wav": {
     "in": [
      [
       "sp:glitch_robot2.flac",
@@ -1534,7 +1534,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-phone1/sp:mehackit_phone1.wav": {
+   "electronic/mehackit-phone1/sp-mehackit_phone1.wav": {
     "in": [
      [
       "sp:mehackit_phone1.flac",
@@ -1547,7 +1547,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-phone2/sp:mehackit_phone2.wav": {
+   "electronic/mehackit-phone2/sp-mehackit_phone2.wav": {
     "in": [
      [
       "sp:mehackit_phone2.flac",
@@ -1560,7 +1560,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "electronic/mehackit-phone3/sp:mehackit_phone3.wav": {
+   "electronic/mehackit-phone3/sp-mehackit_phone3.wav": {
     "in": [
      [
       "sp:mehackit_phone3.flac",
@@ -1573,7 +1573,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "electronic/mehackit-phone4/sp:mehackit_phone4.wav": {
+   "electronic/mehackit-phone4/sp-mehackit_phone4.wav": {
     "in": [
      [
       "sp:mehackit_phone4.flac",
@@ -1586,7 +1586,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "electronic/mehackit-robot1/sp:mehackit_robot1.wav": {
+   "electronic/mehackit-robot1/sp-mehackit_robot1.wav": {
     "in": [
      [
       "sp:mehackit_robot1.flac",
@@ -1599,7 +1599,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-robot2/sp:mehackit_robot2.wav": {
+   "electronic/mehackit-robot2/sp-mehackit_robot2.wav": {
     "in": [
      [
       "sp:mehackit_robot2.flac",
@@ -1612,7 +1612,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-robot3/sp:mehackit_robot3.wav": {
+   "electronic/mehackit-robot3/sp-mehackit_robot3.wav": {
     "in": [
      [
       "sp:mehackit_robot3.flac",
@@ -1625,7 +1625,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-robot4/sp:mehackit_robot4.wav": {
+   "electronic/mehackit-robot4/sp-mehackit_robot4.wav": {
     "in": [
      [
       "sp:mehackit_robot4.flac",
@@ -1638,7 +1638,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-robot5/sp:mehackit_robot5.wav": {
+   "electronic/mehackit-robot5/sp-mehackit_robot5.wav": {
     "in": [
      [
       "sp:mehackit_robot5.flac",
@@ -1651,7 +1651,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-robot6/sp:mehackit_robot6.wav": {
+   "electronic/mehackit-robot6/sp-mehackit_robot6.wav": {
     "in": [
      [
       "sp:mehackit_robot6.flac",
@@ -1664,7 +1664,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "electronic/mehackit-robot7/sp:mehackit_robot7.wav": {
+   "electronic/mehackit-robot7/sp-mehackit_robot7.wav": {
     "in": [
      [
       "sp:mehackit_robot7.flac",
@@ -1677,7 +1677,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/bell/sp:perc_bell.wav": {
+   "fx/bell/sp-perc_bell.wav": {
     "in": [
      [
       "sp:perc_bell.flac",
@@ -1690,7 +1690,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "fx/bell2/sp:perc_bell2.wav": {
+   "fx/bell2/sp-perc_bell2.wav": {
     "in": [
      [
       "sp:perc_bell2.flac",
@@ -1703,7 +1703,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "fx/door/sp:perc_door.wav": {
+   "fx/door/sp-perc_door.wav": {
     "in": [
      [
       "sp:perc_door.flac",
@@ -1716,7 +1716,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/impact1/sp:perc_impact1.wav": {
+   "fx/impact1/sp-perc_impact1.wav": {
     "in": [
      [
       "sp:perc_impact1.flac",
@@ -1729,7 +1729,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/impact2/sp:perc_impact2.wav": {
+   "fx/impact2/sp-perc_impact2.wav": {
     "in": [
      [
       "sp:perc_impact2.flac",
@@ -1742,7 +1742,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/swash/sp:perc_swash.wav": {
+   "fx/swash/sp-perc_swash.wav": {
     "in": [
      [
       "sp:perc_swash.flac",
@@ -1755,7 +1755,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/swoosh/sp:perc_swoosh.wav": {
+   "fx/swoosh/sp-perc_swoosh.wav": {
     "in": [
      [
       "sp:perc_swoosh.flac",
@@ -1768,7 +1768,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "fx/till/sp:perc_till.wav": {
+   "fx/till/sp-perc_till.wav": {
     "in": [
      [
       "sp:perc_till.flac",
@@ -1782,7 +1782,7 @@
     "fadeOut": 8820,
     "mono": true
    },
-   "fx/burp/sp:misc_burp.wav": {
+   "fx/burp/sp-misc_burp.wav": {
     "in": [
      [
       "sp:misc_burp.flac",
@@ -1796,7 +1796,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "fx/cineboom/sp:misc_cineboom.wav": {
+   "fx/cineboom/sp-misc_cineboom.wav": {
     "in": [
      [
       "sp:misc_cineboom.flac",
@@ -1809,7 +1809,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "fx/crow/sp:misc_crow.wav": {
+   "fx/crow/sp-misc_crow.wav": {
     "in": [
      [
       "sp:misc_crow.flac",
@@ -1823,7 +1823,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "fx/backspin/sp:vinyl_backspin.wav": {
+   "fx/backspin/sp-vinyl_backspin.wav": {
     "in": [
      [
       "sp:vinyl_backspin.flac",
@@ -1836,7 +1836,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/hiss/sp:vinyl_hiss.wav": {
+   "fx/hiss/sp-vinyl_hiss.wav": {
     "in": [
      [
       "sp:vinyl_hiss.flac",
@@ -1849,7 +1849,7 @@
     "fadeIn": 0,
     "fadeOut": 8820
    },
-   "fx/rewind/sp:vinyl_rewind.wav": {
+   "fx/rewind/sp-vinyl_rewind.wav": {
     "in": [
      [
       "sp:vinyl_rewind.flac",
@@ -1862,7 +1862,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "fx/scratch/sp:vinyl_scratch.wav": {
+   "fx/scratch/sp-vinyl_scratch.wav": {
     "in": [
      [
       "sp:vinyl_scratch.flac",
@@ -1876,7 +1876,7 @@
     "fadeOut": 441,
     "mono": true
    },
-   "textures/choir/sp:ambi_choir.wav": {
+   "textures/choir/sp-ambi_choir.wav": {
     "in": [
      [
       "sp:ambi_choir.flac",
@@ -1889,7 +1889,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/dark-woosh/sp:ambi_dark_woosh.wav": {
+   "textures/dark-woosh/sp-ambi_dark_woosh.wav": {
     "in": [
      [
       "sp:ambi_dark_woosh.flac",
@@ -1902,7 +1902,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/drone/sp:ambi_drone.wav": {
+   "textures/drone/sp-ambi_drone.wav": {
     "in": [
      [
       "sp:ambi_drone.flac",
@@ -1915,7 +1915,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/glass-hum/sp:ambi_glass_hum.wav": {
+   "textures/glass-hum/sp-ambi_glass_hum.wav": {
     "in": [
      [
       "sp:ambi_glass_hum.flac",
@@ -1928,7 +1928,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/glass-rub/sp:ambi_glass_rub.wav": {
+   "textures/glass-rub/sp-ambi_glass_rub.wav": {
     "in": [
      [
       "sp:ambi_glass_rub.flac",
@@ -1941,7 +1941,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/haunted-hum/sp:ambi_haunted_hum.wav": {
+   "textures/haunted-hum/sp-ambi_haunted_hum.wav": {
     "in": [
      [
       "sp:ambi_haunted_hum.flac",
@@ -1954,7 +1954,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/lunar-land/sp:ambi_lunar_land.wav": {
+   "textures/lunar-land/sp-ambi_lunar_land.wav": {
     "in": [
      [
       "sp:ambi_lunar_land.flac",
@@ -1967,7 +1967,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/piano/sp:ambi_piano.wav": {
+   "textures/piano/sp-ambi_piano.wav": {
     "in": [
      [
       "sp:ambi_piano.flac",
@@ -1980,7 +1980,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/sauna/sp:ambi_sauna.wav": {
+   "textures/sauna/sp-ambi_sauna.wav": {
     "in": [
      [
       "sp:ambi_sauna.flac",
@@ -1993,7 +1993,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/soft-buzz/sp:ambi_soft_buzz.wav": {
+   "textures/soft-buzz/sp-ambi_soft_buzz.wav": {
     "in": [
      [
       "sp:ambi_soft_buzz.flac",
@@ -2006,7 +2006,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/swoosh/sp:ambi_swoosh.wav": {
+   "textures/swoosh/sp-ambi_swoosh.wav": {
     "in": [
      [
       "sp:ambi_swoosh.flac",
@@ -2019,7 +2019,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/pad-1/sp:tbd_pad_1.wav": {
+   "textures/pad-1/sp-tbd_pad_1.wav": {
     "in": [
      [
       "sp:tbd_pad_1.flac",
@@ -2032,7 +2032,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/pad-2/sp:tbd_pad_2.wav": {
+   "textures/pad-2/sp-tbd_pad_2.wav": {
     "in": [
      [
       "sp:tbd_pad_2.flac",
@@ -2045,7 +2045,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/pad-3/sp:tbd_pad_3.wav": {
+   "textures/pad-3/sp-tbd_pad_3.wav": {
     "in": [
      [
       "sp:tbd_pad_3.flac",
@@ -2058,7 +2058,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/pad-4/sp:tbd_pad_4.wav": {
+   "textures/pad-4/sp-tbd_pad_4.wav": {
     "in": [
      [
       "sp:tbd_pad_4.flac",
@@ -2071,7 +2071,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/voctone/sp:tbd_voctone.wav": {
+   "textures/voctone/sp-tbd_voctone.wav": {
     "in": [
      [
       "sp:tbd_voctone.flac",
@@ -2084,7 +2084,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/highkey-c4/sp:tbd_highkey_c4.wav": {
+   "textures/highkey-c4/sp-tbd_highkey_c4.wav": {
     "in": [
      [
       "sp:tbd_highkey_c4.flac",
@@ -2097,7 +2097,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "textures/fxbed-loop/sp:tbd_fxbed_loop.wav": {
+   "textures/fxbed-loop/sp-tbd_fxbed_loop.wav": {
     "in": [
      [
       "sp:tbd_fxbed_loop.flac",
@@ -2110,7 +2110,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/3d-printer/sp:loop_3d_printer.wav": {
+   "loops/3d-printer/sp-loop_3d_printer.wav": {
     "in": [
      [
       "sp:loop_3d_printer.flac",
@@ -2123,7 +2123,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/compus/sp:loop_compus.wav": {
+   "loops/compus/sp-loop_compus.wav": {
     "in": [
      [
       "sp:loop_compus.flac",
@@ -2136,7 +2136,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/drone-g-97/sp:loop_drone_g_97.wav": {
+   "loops/drone-g-97/sp-loop_drone_g_97.wav": {
     "in": [
      [
       "sp:loop_drone_g_97.flac",
@@ -2149,7 +2149,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/electric/sp:loop_electric.wav": {
+   "loops/electric/sp-loop_electric.wav": {
     "in": [
      [
       "sp:loop_electric.flac",
@@ -2162,7 +2162,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/garzul/sp:loop_garzul.wav": {
+   "loops/garzul/sp-loop_garzul.wav": {
     "in": [
      [
       "sp:loop_garzul.flac",
@@ -2175,7 +2175,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/industrial/sp:loop_industrial.wav": {
+   "loops/industrial/sp-loop_industrial.wav": {
     "in": [
      [
       "sp:loop_industrial.flac",
@@ -2188,7 +2188,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/mehackit1/sp:loop_mehackit1.wav": {
+   "loops/mehackit1/sp-loop_mehackit1.wav": {
     "in": [
      [
       "sp:loop_mehackit1.flac",
@@ -2201,7 +2201,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/mehackit2/sp:loop_mehackit2.wav": {
+   "loops/mehackit2/sp-loop_mehackit2.wav": {
     "in": [
      [
       "sp:loop_mehackit2.flac",
@@ -2214,7 +2214,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/mika/sp:loop_mika.wav": {
+   "loops/mika/sp-loop_mika.wav": {
     "in": [
      [
       "sp:loop_mika.flac",
@@ -2227,7 +2227,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/perc1/sp:loop_perc1.wav": {
+   "loops/perc1/sp-loop_perc1.wav": {
     "in": [
      [
       "sp:loop_perc1.flac",
@@ -2240,7 +2240,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/perc2/sp:loop_perc2.wav": {
+   "loops/perc2/sp-loop_perc2.wav": {
     "in": [
      [
       "sp:loop_perc2.flac",
@@ -2253,7 +2253,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/safari/sp:loop_safari.wav": {
+   "loops/safari/sp-loop_safari.wav": {
     "in": [
      [
       "sp:loop_safari.flac",
@@ -2266,7 +2266,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/tabla/sp:loop_tabla.wav": {
+   "loops/tabla/sp-loop_tabla.wav": {
     "in": [
      [
       "sp:loop_tabla.flac",
@@ -2279,7 +2279,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/weirdo/sp:loop_weirdo.wav": {
+   "loops/weirdo/sp-loop_weirdo.wav": {
     "in": [
      [
       "sp:loop_weirdo.flac",
@@ -2292,7 +2292,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/beat-a/sp:arovane_beat_a.wav": {
+   "loops/beat-a/sp-arovane_beat_a.wav": {
     "in": [
      [
       "sp:arovane_beat_a.flac",
@@ -2305,7 +2305,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/beat-b/sp:arovane_beat_b.wav": {
+   "loops/beat-b/sp-arovane_beat_b.wav": {
     "in": [
      [
       "sp:arovane_beat_b.flac",
@@ -2318,7 +2318,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/beat-c/sp:arovane_beat_c.wav": {
+   "loops/beat-c/sp-arovane_beat_c.wav": {
     "in": [
      [
       "sp:arovane_beat_c.flac",
@@ -2331,7 +2331,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/beat-d/sp:arovane_beat_d.wav": {
+   "loops/beat-d/sp-arovane_beat_d.wav": {
     "in": [
      [
       "sp:arovane_beat_d.flac",
@@ -2344,7 +2344,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "loops/beat-e/sp:arovane_beat_e.wav": {
+   "loops/beat-e/sp-arovane_beat_e.wav": {
     "in": [
      [
       "sp:arovane_beat_e.flac",
@@ -2357,7 +2357,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/dnb-f/sp:bass_dnb_f.wav": {
+   "bass/dnb-f/sp-bass_dnb_f.wav": {
     "in": [
      [
       "sp:bass_dnb_f.flac",
@@ -2370,7 +2370,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/drop-c/sp:bass_drop_c.wav": {
+   "bass/drop-c/sp-bass_drop_c.wav": {
     "in": [
      [
       "sp:bass_drop_c.flac",
@@ -2383,7 +2383,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/hard-c/sp:bass_hard_c.wav": {
+   "bass/hard-c/sp-bass_hard_c.wav": {
     "in": [
      [
       "sp:bass_hard_c.flac",
@@ -2396,7 +2396,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/hit-c/sp:bass_hit_c.wav": {
+   "bass/hit-c/sp-bass_hit_c.wav": {
     "in": [
      [
       "sp:bass_hit_c.flac",
@@ -2409,7 +2409,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/thick-c/sp:bass_thick_c.wav": {
+   "bass/thick-c/sp-bass_thick_c.wav": {
     "in": [
      [
       "sp:bass_thick_c.flac",
@@ -2422,7 +2422,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/trance-c/sp:bass_trance_c.wav": {
+   "bass/trance-c/sp-bass_trance_c.wav": {
     "in": [
      [
       "sp:bass_trance_c.flac",
@@ -2435,7 +2435,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/voxy-c/sp:bass_voxy_c.wav": {
+   "bass/voxy-c/sp-bass_voxy_c.wav": {
     "in": [
      [
       "sp:bass_voxy_c.flac",
@@ -2448,7 +2448,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/voxy-hit-c/sp:bass_voxy_hit_c.wav": {
+   "bass/voxy-hit-c/sp-bass_voxy_hit_c.wav": {
     "in": [
      [
       "sp:bass_voxy_hit_c.flac",
@@ -2461,7 +2461,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/woodsy-c/sp:bass_woodsy_c.wav": {
+   "bass/woodsy-c/sp-bass_woodsy_c.wav": {
     "in": [
      [
       "sp:bass_woodsy_c.flac",
@@ -2474,7 +2474,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/bass-g/sp:glitch_bass_g.wav": {
+   "bass/bass-g/sp-glitch_bass_g.wav": {
     "in": [
      [
       "sp:glitch_bass_g.flac",
@@ -2487,7 +2487,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/e-fifths/sp:guit_e_fifths.wav": {
+   "bass/e-fifths/sp-guit_e_fifths.wav": {
     "in": [
      [
       "sp:guit_e_fifths.flac",
@@ -2500,7 +2500,7 @@
     "fadeIn": 0,
     "fadeOut": 441
    },
-   "bass/e-slide/sp:guit_e_slide.wav": {
+   "bass/e-slide/sp-guit_e_slide.wav": {
     "in": [
      [
       "sp:guit_e_slide.flac",
@@ -2514,7 +2514,7 @@
     "fadeOut": 44100,
     "mono": true
    },
-   "bass/em9/sp:guit_em9.wav": {
+   "bass/em9/sp-guit_em9.wav": {
     "in": [
      [
       "sp:guit_em9.flac",
@@ -2527,7 +2527,7 @@
     "fadeIn": 0,
     "fadeOut": 44100
    },
-   "bass/harmonics/sp:guit_harmonics.wav": {
+   "bass/harmonics/sp-guit_harmonics.wav": {
     "in": [
      [
       "sp:guit_harmonics.flac",
@@ -2559,7 +2559,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "kicks/ada/sp:bd_ada.wav",
+     "file": "kicks/ada/sp-bd_ada.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -2574,7 +2574,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/boom/sp:bd_boom.wav",
+     "file": "kicks/boom/sp-bd_boom.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -2589,7 +2589,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/chip/sp:bd_chip.wav",
+     "file": "kicks/chip/sp-bd_chip.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -2604,7 +2604,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/fat/sp:bd_fat.wav",
+     "file": "kicks/fat/sp-bd_fat.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -2619,7 +2619,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/gas/sp:bd_gas.wav",
+     "file": "kicks/gas/sp-bd_gas.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -2634,7 +2634,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/haus/sp:bd_haus.wav",
+     "file": "kicks/haus/sp-bd_haus.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -2649,7 +2649,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/jazz/sp:bd_jazz.wav",
+     "file": "kicks/jazz/sp-bd_jazz.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -2664,7 +2664,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/klub/sp:bd_klub.wav",
+     "file": "kicks/klub/sp-bd_klub.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -2679,7 +2679,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/mehackit/sp:bd_mehackit.wav",
+     "file": "kicks/mehackit/sp-bd_mehackit.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -2694,7 +2694,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/pure/sp:bd_pure.wav",
+     "file": "kicks/pure/sp-bd_pure.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -2709,7 +2709,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/sone/sp:bd_sone.wav",
+     "file": "kicks/sone/sp-bd_sone.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -2724,7 +2724,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/tek/sp:bd_tek.wav",
+     "file": "kicks/tek/sp-bd_tek.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -2739,7 +2739,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/zome/sp:bd_zome.wav",
+     "file": "kicks/zome/sp-bd_zome.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -2754,7 +2754,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/zum/sp:bd_zum.wav",
+     "file": "kicks/zum/sp-bd_zum.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -2769,7 +2769,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/bass-hard/sp:drum_bass_hard.wav",
+     "file": "kicks/bass-hard/sp-drum_bass_hard.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -2784,7 +2784,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/bass-soft/sp:drum_bass_soft.wav",
+     "file": "kicks/bass-soft/sp-drum_bass_soft.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -2799,7 +2799,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/heavy-kick/sp:drum_heavy_kick.wav",
+     "file": "kicks/heavy-kick/sp-drum_heavy_kick.wav",
      "root": 52,
      "lo": 52,
      "hi": 52,
@@ -2814,7 +2814,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/hollow-kick/sp:elec_hollow_kick.wav",
+     "file": "kicks/hollow-kick/sp-elec_hollow_kick.wav",
      "root": 53,
      "lo": 53,
      "hi": 53,
@@ -2829,7 +2829,7 @@
      "rr": 1
     },
     {
-     "file": "kicks/soft-kick/sp:elec_soft_kick.wav",
+     "file": "kicks/soft-kick/sp-elec_soft_kick.wav",
      "root": 54,
      "lo": 54,
      "hi": 54,
@@ -2937,7 +2937,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "snares/dub/sp:sn_dub.wav",
+     "file": "snares/dub/sp-sn_dub.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -2952,7 +2952,7 @@
      "rr": 1
     },
     {
-     "file": "snares/dolf/sp:sn_dolf.wav",
+     "file": "snares/dolf/sp-sn_dolf.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -2967,7 +2967,7 @@
      "rr": 1
     },
     {
-     "file": "snares/generic/sp:sn_generic.wav",
+     "file": "snares/generic/sp-sn_generic.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -2982,7 +2982,7 @@
      "rr": 1
     },
     {
-     "file": "snares/zome/sp:sn_zome.wav",
+     "file": "snares/zome/sp-sn_zome.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -2997,7 +2997,7 @@
      "rr": 1
     },
     {
-     "file": "snares/snare-hard/sp:drum_snare_hard.wav",
+     "file": "snares/snare-hard/sp-drum_snare_hard.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -3012,7 +3012,7 @@
      "rr": 1
     },
     {
-     "file": "snares/snare-soft/sp:drum_snare_soft.wav",
+     "file": "snares/snare-soft/sp-drum_snare_soft.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -3027,7 +3027,7 @@
      "rr": 1
     },
     {
-     "file": "snares/roll/sp:drum_roll.wav",
+     "file": "snares/roll/sp-drum_roll.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -3042,7 +3042,7 @@
      "rr": 1
     },
     {
-     "file": "snares/snare/sp:elec_snare.wav",
+     "file": "snares/snare/sp-elec_snare.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -3057,7 +3057,7 @@
      "rr": 1
     },
     {
-     "file": "snares/hi-snare/sp:elec_hi_snare.wav",
+     "file": "snares/hi-snare/sp-elec_hi_snare.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -3072,7 +3072,7 @@
      "rr": 1
     },
     {
-     "file": "snares/mid-snare/sp:elec_mid_snare.wav",
+     "file": "snares/mid-snare/sp-elec_mid_snare.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -3087,7 +3087,7 @@
      "rr": 1
     },
     {
-     "file": "snares/lo-snare/sp:elec_lo_snare.wav",
+     "file": "snares/lo-snare/sp-elec_lo_snare.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -3102,7 +3102,7 @@
      "rr": 1
     },
     {
-     "file": "snares/filt-snare/sp:elec_filt_snare.wav",
+     "file": "snares/filt-snare/sp-elec_filt_snare.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -3117,7 +3117,7 @@
      "rr": 1
     },
     {
-     "file": "snares/snap/sp:perc_snap.wav",
+     "file": "snares/snap/sp-perc_snap.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -3132,7 +3132,7 @@
      "rr": 1
     },
     {
-     "file": "snares/snap2/sp:perc_snap2.wav",
+     "file": "snares/snap2/sp-perc_snap2.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -3220,7 +3220,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "hats/bdu/sp:hat_bdu.wav",
+     "file": "hats/bdu/sp-hat_bdu.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -3235,7 +3235,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cab/sp:hat_cab.wav",
+     "file": "hats/cab/sp-hat_cab.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -3250,7 +3250,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cats/sp:hat_cats.wav",
+     "file": "hats/cats/sp-hat_cats.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -3265,7 +3265,7 @@
      "rr": 1
     },
     {
-     "file": "hats/gem/sp:hat_gem.wav",
+     "file": "hats/gem/sp-hat_gem.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -3280,7 +3280,7 @@
      "rr": 1
     },
     {
-     "file": "hats/gnu/sp:hat_gnu.wav",
+     "file": "hats/gnu/sp-hat_gnu.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -3295,7 +3295,7 @@
      "rr": 1
     },
     {
-     "file": "hats/gump/sp:hat_gump.wav",
+     "file": "hats/gump/sp-hat_gump.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -3310,7 +3310,7 @@
      "rr": 1
     },
     {
-     "file": "hats/hier/sp:hat_hier.wav",
+     "file": "hats/hier/sp-hat_hier.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -3325,7 +3325,7 @@
      "rr": 1
     },
     {
-     "file": "hats/len/sp:hat_len.wav",
+     "file": "hats/len/sp-hat_len.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -3340,7 +3340,7 @@
      "rr": 1
     },
     {
-     "file": "hats/mess/sp:hat_mess.wav",
+     "file": "hats/mess/sp-hat_mess.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -3355,7 +3355,7 @@
      "rr": 1
     },
     {
-     "file": "hats/metal/sp:hat_metal.wav",
+     "file": "hats/metal/sp-hat_metal.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -3370,7 +3370,7 @@
      "rr": 1
     },
     {
-     "file": "hats/noiz/sp:hat_noiz.wav",
+     "file": "hats/noiz/sp-hat_noiz.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -3385,7 +3385,7 @@
      "rr": 1
     },
     {
-     "file": "hats/psych/sp:hat_psych.wav",
+     "file": "hats/psych/sp-hat_psych.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -3400,7 +3400,7 @@
      "rr": 1
     },
     {
-     "file": "hats/raw/sp:hat_raw.wav",
+     "file": "hats/raw/sp-hat_raw.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -3415,7 +3415,7 @@
      "rr": 1
     },
     {
-     "file": "hats/sci/sp:hat_sci.wav",
+     "file": "hats/sci/sp-hat_sci.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -3430,7 +3430,7 @@
      "rr": 1
     },
     {
-     "file": "hats/snap/sp:hat_snap.wav",
+     "file": "hats/snap/sp-hat_snap.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -3445,7 +3445,7 @@
      "rr": 1
     },
     {
-     "file": "hats/star/sp:hat_star.wav",
+     "file": "hats/star/sp-hat_star.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -3460,7 +3460,7 @@
      "rr": 1
     },
     {
-     "file": "hats/tap/sp:hat_tap.wav",
+     "file": "hats/tap/sp-hat_tap.wav",
      "root": 52,
      "lo": 52,
      "hi": 52,
@@ -3475,7 +3475,7 @@
      "rr": 1
     },
     {
-     "file": "hats/yosh/sp:hat_yosh.wav",
+     "file": "hats/yosh/sp-hat_yosh.wav",
      "root": 53,
      "lo": 53,
      "hi": 53,
@@ -3490,7 +3490,7 @@
      "rr": 1
     },
     {
-     "file": "hats/zan/sp:hat_zan.wav",
+     "file": "hats/zan/sp-hat_zan.wav",
      "root": 54,
      "lo": 54,
      "hi": 54,
@@ -3505,7 +3505,7 @@
      "rr": 1
     },
     {
-     "file": "hats/zap/sp:hat_zap.wav",
+     "file": "hats/zap/sp-hat_zap.wav",
      "root": 55,
      "lo": 55,
      "hi": 55,
@@ -3520,7 +3520,7 @@
      "rr": 1
     },
     {
-     "file": "hats/zild/sp:hat_zild.wav",
+     "file": "hats/zild/sp-hat_zild.wav",
      "root": 56,
      "lo": 56,
      "hi": 56,
@@ -3535,7 +3535,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cymbal-closed/sp:drum_cymbal_closed.wav",
+     "file": "hats/cymbal-closed/sp-drum_cymbal_closed.wav",
      "root": 57,
      "lo": 57,
      "hi": 57,
@@ -3550,7 +3550,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cymbal-pedal/sp:drum_cymbal_pedal.wav",
+     "file": "hats/cymbal-pedal/sp-drum_cymbal_pedal.wav",
      "root": 58,
      "lo": 58,
      "hi": 58,
@@ -3565,7 +3565,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cymbal-open/sp:drum_cymbal_open.wav",
+     "file": "hats/cymbal-open/sp-drum_cymbal_open.wav",
      "root": 59,
      "lo": 59,
      "hi": 59,
@@ -3580,7 +3580,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cymbal-soft/sp:drum_cymbal_soft.wav",
+     "file": "hats/cymbal-soft/sp-drum_cymbal_soft.wav",
      "root": 60,
      "lo": 60,
      "hi": 60,
@@ -3595,7 +3595,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cymbal-hard/sp:drum_cymbal_hard.wav",
+     "file": "hats/cymbal-hard/sp-drum_cymbal_hard.wav",
      "root": 61,
      "lo": 61,
      "hi": 61,
@@ -3610,7 +3610,7 @@
      "rr": 1
     },
     {
-     "file": "hats/splash-soft/sp:drum_splash_soft.wav",
+     "file": "hats/splash-soft/sp-drum_splash_soft.wav",
      "root": 62,
      "lo": 62,
      "hi": 62,
@@ -3625,7 +3625,7 @@
      "rr": 1
     },
     {
-     "file": "hats/splash-hard/sp:drum_splash_hard.wav",
+     "file": "hats/splash-hard/sp-drum_splash_hard.wav",
      "root": 63,
      "lo": 63,
      "hi": 63,
@@ -3640,7 +3640,7 @@
      "rr": 1
     },
     {
-     "file": "hats/tri/sp:ride_tri.wav",
+     "file": "hats/tri/sp-ride_tri.wav",
      "root": 64,
      "lo": 64,
      "hi": 64,
@@ -3655,7 +3655,7 @@
      "rr": 1
     },
     {
-     "file": "hats/via/sp:ride_via.wav",
+     "file": "hats/via/sp-ride_via.wav",
      "root": 65,
      "lo": 65,
      "hi": 65,
@@ -3670,7 +3670,7 @@
      "rr": 1
     },
     {
-     "file": "hats/cymbal/sp:elec_cymbal.wav",
+     "file": "hats/cymbal/sp-elec_cymbal.wav",
      "root": 66,
      "lo": 66,
      "hi": 66,
@@ -3826,7 +3826,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "toms/tom-lo-soft/sp:drum_tom_lo_soft.wav",
+     "file": "toms/tom-lo-soft/sp-drum_tom_lo_soft.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -3841,7 +3841,7 @@
      "rr": 1
     },
     {
-     "file": "toms/tom-lo-hard/sp:drum_tom_lo_hard.wav",
+     "file": "toms/tom-lo-hard/sp-drum_tom_lo_hard.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -3856,7 +3856,7 @@
      "rr": 1
     },
     {
-     "file": "toms/tom-mid-soft/sp:drum_tom_mid_soft.wav",
+     "file": "toms/tom-mid-soft/sp-drum_tom_mid_soft.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -3871,7 +3871,7 @@
      "rr": 1
     },
     {
-     "file": "toms/tom-mid-hard/sp:drum_tom_mid_hard.wav",
+     "file": "toms/tom-mid-hard/sp-drum_tom_mid_hard.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -3886,7 +3886,7 @@
      "rr": 1
     },
     {
-     "file": "toms/tom-hi-soft/sp:drum_tom_hi_soft.wav",
+     "file": "toms/tom-hi-soft/sp-drum_tom_hi_soft.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -3901,7 +3901,7 @@
      "rr": 1
     },
     {
-     "file": "toms/tom-hi-hard/sp:drum_tom_hi_hard.wav",
+     "file": "toms/tom-hi-hard/sp-drum_tom_hi_hard.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -3916,7 +3916,7 @@
      "rr": 1
     },
     {
-     "file": "toms/cowbell/sp:drum_cowbell.wav",
+     "file": "toms/cowbell/sp-drum_cowbell.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -3931,7 +3931,7 @@
      "rr": 1
     },
     {
-     "file": "toms/fuzz-tom/sp:elec_fuzz_tom.wav",
+     "file": "toms/fuzz-tom/sp-elec_fuzz_tom.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -3946,7 +3946,7 @@
      "rr": 1
     },
     {
-     "file": "toms/wood/sp:elec_wood.wav",
+     "file": "toms/wood/sp-elec_wood.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -3961,7 +3961,7 @@
      "rr": 1
     },
     {
-     "file": "toms/tick/sp:elec_tick.wav",
+     "file": "toms/tick/sp-elec_tick.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -3976,7 +3976,7 @@
      "rr": 1
     },
     {
-     "file": "toms/triangle/sp:elec_triangle.wav",
+     "file": "toms/triangle/sp-elec_triangle.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -3991,7 +3991,7 @@
      "rr": 1
     },
     {
-     "file": "toms/pop/sp:elec_pop.wav",
+     "file": "toms/pop/sp-elec_pop.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -4006,7 +4006,7 @@
      "rr": 1
     },
     {
-     "file": "toms/bong/sp:elec_bong.wav",
+     "file": "toms/bong/sp-elec_bong.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -4021,7 +4021,7 @@
      "rr": 1
     },
     {
-     "file": "toms/perc-tap-1/sp:tbd_perc_tap_1.wav",
+     "file": "toms/perc-tap-1/sp-tbd_perc_tap_1.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -4036,7 +4036,7 @@
      "rr": 1
     },
     {
-     "file": "toms/perc-tap-2/sp:tbd_perc_tap_2.wav",
+     "file": "toms/perc-tap-2/sp-tbd_perc_tap_2.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -4051,7 +4051,7 @@
      "rr": 1
     },
     {
-     "file": "toms/perc-hat/sp:tbd_perc_hat.wav",
+     "file": "toms/perc-hat/sp-tbd_perc_hat.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -4066,7 +4066,7 @@
      "rr": 1
     },
     {
-     "file": "toms/perc-blip/sp:tbd_perc_blip.wav",
+     "file": "toms/perc-blip/sp-tbd_perc_blip.wav",
      "root": 52,
      "lo": 52,
      "hi": 52,
@@ -4166,7 +4166,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "electronic/beep/sp:elec_beep.wav",
+     "file": "electronic/beep/sp-elec_beep.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -4181,7 +4181,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/bell/sp:elec_bell.wav",
+     "file": "electronic/bell/sp-elec_bell.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -4196,7 +4196,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/blip/sp:elec_blip.wav",
+     "file": "electronic/blip/sp-elec_blip.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -4211,7 +4211,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/blip2/sp:elec_blip2.wav",
+     "file": "electronic/blip2/sp-elec_blip2.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -4226,7 +4226,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/blup/sp:elec_blup.wav",
+     "file": "electronic/blup/sp-elec_blup.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -4241,7 +4241,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/chime/sp:elec_chime.wav",
+     "file": "electronic/chime/sp-elec_chime.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -4256,7 +4256,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/flip/sp:elec_flip.wav",
+     "file": "electronic/flip/sp-elec_flip.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -4271,7 +4271,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/ping/sp:elec_ping.wav",
+     "file": "electronic/ping/sp-elec_ping.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -4286,7 +4286,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/plip/sp:elec_plip.wav",
+     "file": "electronic/plip/sp-elec_plip.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -4301,7 +4301,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/twang/sp:elec_twang.wav",
+     "file": "electronic/twang/sp-elec_twang.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -4316,7 +4316,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/twip/sp:elec_twip.wav",
+     "file": "electronic/twip/sp-elec_twip.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -4331,7 +4331,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-perc1/sp:glitch_perc1.wav",
+     "file": "electronic/glitch-perc1/sp-glitch_perc1.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -4346,7 +4346,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-perc2/sp:glitch_perc2.wav",
+     "file": "electronic/glitch-perc2/sp-glitch_perc2.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -4361,7 +4361,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-perc3/sp:glitch_perc3.wav",
+     "file": "electronic/glitch-perc3/sp-glitch_perc3.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -4376,7 +4376,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-perc4/sp:glitch_perc4.wav",
+     "file": "electronic/glitch-perc4/sp-glitch_perc4.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -4391,7 +4391,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-perc5/sp:glitch_perc5.wav",
+     "file": "electronic/glitch-perc5/sp-glitch_perc5.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -4406,7 +4406,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-robot1/sp:glitch_robot1.wav",
+     "file": "electronic/glitch-robot1/sp-glitch_robot1.wav",
      "root": 52,
      "lo": 52,
      "hi": 52,
@@ -4421,7 +4421,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/glitch-robot2/sp:glitch_robot2.wav",
+     "file": "electronic/glitch-robot2/sp-glitch_robot2.wav",
      "root": 53,
      "lo": 53,
      "hi": 53,
@@ -4436,7 +4436,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-phone1/sp:mehackit_phone1.wav",
+     "file": "electronic/mehackit-phone1/sp-mehackit_phone1.wav",
      "root": 54,
      "lo": 54,
      "hi": 54,
@@ -4451,7 +4451,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-phone2/sp:mehackit_phone2.wav",
+     "file": "electronic/mehackit-phone2/sp-mehackit_phone2.wav",
      "root": 55,
      "lo": 55,
      "hi": 55,
@@ -4466,7 +4466,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-phone3/sp:mehackit_phone3.wav",
+     "file": "electronic/mehackit-phone3/sp-mehackit_phone3.wav",
      "root": 56,
      "lo": 56,
      "hi": 56,
@@ -4481,7 +4481,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-phone4/sp:mehackit_phone4.wav",
+     "file": "electronic/mehackit-phone4/sp-mehackit_phone4.wav",
      "root": 57,
      "lo": 57,
      "hi": 57,
@@ -4496,7 +4496,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot1/sp:mehackit_robot1.wav",
+     "file": "electronic/mehackit-robot1/sp-mehackit_robot1.wav",
      "root": 58,
      "lo": 58,
      "hi": 58,
@@ -4511,7 +4511,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot2/sp:mehackit_robot2.wav",
+     "file": "electronic/mehackit-robot2/sp-mehackit_robot2.wav",
      "root": 59,
      "lo": 59,
      "hi": 59,
@@ -4526,7 +4526,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot3/sp:mehackit_robot3.wav",
+     "file": "electronic/mehackit-robot3/sp-mehackit_robot3.wav",
      "root": 60,
      "lo": 60,
      "hi": 60,
@@ -4541,7 +4541,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot4/sp:mehackit_robot4.wav",
+     "file": "electronic/mehackit-robot4/sp-mehackit_robot4.wav",
      "root": 61,
      "lo": 61,
      "hi": 61,
@@ -4556,7 +4556,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot5/sp:mehackit_robot5.wav",
+     "file": "electronic/mehackit-robot5/sp-mehackit_robot5.wav",
      "root": 62,
      "lo": 62,
      "hi": 62,
@@ -4571,7 +4571,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot6/sp:mehackit_robot6.wav",
+     "file": "electronic/mehackit-robot6/sp-mehackit_robot6.wav",
      "root": 63,
      "lo": 63,
      "hi": 63,
@@ -4586,7 +4586,7 @@
      "rr": 1
     },
     {
-     "file": "electronic/mehackit-robot7/sp:mehackit_robot7.wav",
+     "file": "electronic/mehackit-robot7/sp-mehackit_robot7.wav",
      "root": 64,
      "lo": 64,
      "hi": 64,
@@ -4734,7 +4734,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "fx/bell/sp:perc_bell.wav",
+     "file": "fx/bell/sp-perc_bell.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -4749,7 +4749,7 @@
      "rr": 1
     },
     {
-     "file": "fx/bell2/sp:perc_bell2.wav",
+     "file": "fx/bell2/sp-perc_bell2.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -4764,7 +4764,7 @@
      "rr": 1
     },
     {
-     "file": "fx/door/sp:perc_door.wav",
+     "file": "fx/door/sp-perc_door.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -4779,7 +4779,7 @@
      "rr": 1
     },
     {
-     "file": "fx/impact1/sp:perc_impact1.wav",
+     "file": "fx/impact1/sp-perc_impact1.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -4794,7 +4794,7 @@
      "rr": 1
     },
     {
-     "file": "fx/impact2/sp:perc_impact2.wav",
+     "file": "fx/impact2/sp-perc_impact2.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -4809,7 +4809,7 @@
      "rr": 1
     },
     {
-     "file": "fx/swash/sp:perc_swash.wav",
+     "file": "fx/swash/sp-perc_swash.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -4824,7 +4824,7 @@
      "rr": 1
     },
     {
-     "file": "fx/swoosh/sp:perc_swoosh.wav",
+     "file": "fx/swoosh/sp-perc_swoosh.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -4839,7 +4839,7 @@
      "rr": 1
     },
     {
-     "file": "fx/till/sp:perc_till.wav",
+     "file": "fx/till/sp-perc_till.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -4854,7 +4854,7 @@
      "rr": 1
     },
     {
-     "file": "fx/burp/sp:misc_burp.wav",
+     "file": "fx/burp/sp-misc_burp.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -4869,7 +4869,7 @@
      "rr": 1
     },
     {
-     "file": "fx/cineboom/sp:misc_cineboom.wav",
+     "file": "fx/cineboom/sp-misc_cineboom.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -4884,7 +4884,7 @@
      "rr": 1
     },
     {
-     "file": "fx/crow/sp:misc_crow.wav",
+     "file": "fx/crow/sp-misc_crow.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -4899,7 +4899,7 @@
      "rr": 1
     },
     {
-     "file": "fx/backspin/sp:vinyl_backspin.wav",
+     "file": "fx/backspin/sp-vinyl_backspin.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -4914,7 +4914,7 @@
      "rr": 1
     },
     {
-     "file": "fx/hiss/sp:vinyl_hiss.wav",
+     "file": "fx/hiss/sp-vinyl_hiss.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -4929,7 +4929,7 @@
      "rr": 1
     },
     {
-     "file": "fx/rewind/sp:vinyl_rewind.wav",
+     "file": "fx/rewind/sp-vinyl_rewind.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -4944,7 +4944,7 @@
      "rr": 1
     },
     {
-     "file": "fx/scratch/sp:vinyl_scratch.wav",
+     "file": "fx/scratch/sp-vinyl_scratch.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -5036,7 +5036,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "textures/choir/sp:ambi_choir.wav",
+     "file": "textures/choir/sp-ambi_choir.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -5051,7 +5051,7 @@
      "rr": 1
     },
     {
-     "file": "textures/dark-woosh/sp:ambi_dark_woosh.wav",
+     "file": "textures/dark-woosh/sp-ambi_dark_woosh.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -5066,7 +5066,7 @@
      "rr": 1
     },
     {
-     "file": "textures/drone/sp:ambi_drone.wav",
+     "file": "textures/drone/sp-ambi_drone.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -5081,7 +5081,7 @@
      "rr": 1
     },
     {
-     "file": "textures/glass-hum/sp:ambi_glass_hum.wav",
+     "file": "textures/glass-hum/sp-ambi_glass_hum.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -5096,7 +5096,7 @@
      "rr": 1
     },
     {
-     "file": "textures/glass-rub/sp:ambi_glass_rub.wav",
+     "file": "textures/glass-rub/sp-ambi_glass_rub.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -5111,7 +5111,7 @@
      "rr": 1
     },
     {
-     "file": "textures/haunted-hum/sp:ambi_haunted_hum.wav",
+     "file": "textures/haunted-hum/sp-ambi_haunted_hum.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -5126,7 +5126,7 @@
      "rr": 1
     },
     {
-     "file": "textures/lunar-land/sp:ambi_lunar_land.wav",
+     "file": "textures/lunar-land/sp-ambi_lunar_land.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -5141,7 +5141,7 @@
      "rr": 1
     },
     {
-     "file": "textures/piano/sp:ambi_piano.wav",
+     "file": "textures/piano/sp-ambi_piano.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -5156,7 +5156,7 @@
      "rr": 1
     },
     {
-     "file": "textures/sauna/sp:ambi_sauna.wav",
+     "file": "textures/sauna/sp-ambi_sauna.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -5171,7 +5171,7 @@
      "rr": 1
     },
     {
-     "file": "textures/soft-buzz/sp:ambi_soft_buzz.wav",
+     "file": "textures/soft-buzz/sp-ambi_soft_buzz.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -5186,7 +5186,7 @@
      "rr": 1
     },
     {
-     "file": "textures/swoosh/sp:ambi_swoosh.wav",
+     "file": "textures/swoosh/sp-ambi_swoosh.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -5201,7 +5201,7 @@
      "rr": 1
     },
     {
-     "file": "textures/pad-1/sp:tbd_pad_1.wav",
+     "file": "textures/pad-1/sp-tbd_pad_1.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -5216,7 +5216,7 @@
      "rr": 1
     },
     {
-     "file": "textures/pad-2/sp:tbd_pad_2.wav",
+     "file": "textures/pad-2/sp-tbd_pad_2.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -5231,7 +5231,7 @@
      "rr": 1
     },
     {
-     "file": "textures/pad-3/sp:tbd_pad_3.wav",
+     "file": "textures/pad-3/sp-tbd_pad_3.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -5246,7 +5246,7 @@
      "rr": 1
     },
     {
-     "file": "textures/pad-4/sp:tbd_pad_4.wav",
+     "file": "textures/pad-4/sp-tbd_pad_4.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -5261,7 +5261,7 @@
      "rr": 1
     },
     {
-     "file": "textures/voctone/sp:tbd_voctone.wav",
+     "file": "textures/voctone/sp-tbd_voctone.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -5276,7 +5276,7 @@
      "rr": 1
     },
     {
-     "file": "textures/highkey-c4/sp:tbd_highkey_c4.wav",
+     "file": "textures/highkey-c4/sp-tbd_highkey_c4.wav",
      "root": 52,
      "lo": 52,
      "hi": 52,
@@ -5291,7 +5291,7 @@
      "rr": 1
     },
     {
-     "file": "textures/fxbed-loop/sp:tbd_fxbed_loop.wav",
+     "file": "textures/fxbed-loop/sp-tbd_fxbed_loop.wav",
      "root": 53,
      "lo": 53,
      "hi": 53,
@@ -5395,7 +5395,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "loops/3d-printer/sp:loop_3d_printer.wav",
+     "file": "loops/3d-printer/sp-loop_3d_printer.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -5410,7 +5410,7 @@
      "rr": 1
     },
     {
-     "file": "loops/compus/sp:loop_compus.wav",
+     "file": "loops/compus/sp-loop_compus.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -5425,7 +5425,7 @@
      "rr": 1
     },
     {
-     "file": "loops/drone-g-97/sp:loop_drone_g_97.wav",
+     "file": "loops/drone-g-97/sp-loop_drone_g_97.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -5440,7 +5440,7 @@
      "rr": 1
     },
     {
-     "file": "loops/electric/sp:loop_electric.wav",
+     "file": "loops/electric/sp-loop_electric.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -5455,7 +5455,7 @@
      "rr": 1
     },
     {
-     "file": "loops/garzul/sp:loop_garzul.wav",
+     "file": "loops/garzul/sp-loop_garzul.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -5470,7 +5470,7 @@
      "rr": 1
     },
     {
-     "file": "loops/industrial/sp:loop_industrial.wav",
+     "file": "loops/industrial/sp-loop_industrial.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -5485,7 +5485,7 @@
      "rr": 1
     },
     {
-     "file": "loops/mehackit1/sp:loop_mehackit1.wav",
+     "file": "loops/mehackit1/sp-loop_mehackit1.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -5500,7 +5500,7 @@
      "rr": 1
     },
     {
-     "file": "loops/mehackit2/sp:loop_mehackit2.wav",
+     "file": "loops/mehackit2/sp-loop_mehackit2.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -5515,7 +5515,7 @@
      "rr": 1
     },
     {
-     "file": "loops/mika/sp:loop_mika.wav",
+     "file": "loops/mika/sp-loop_mika.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -5530,7 +5530,7 @@
      "rr": 1
     },
     {
-     "file": "loops/perc1/sp:loop_perc1.wav",
+     "file": "loops/perc1/sp-loop_perc1.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -5545,7 +5545,7 @@
      "rr": 1
     },
     {
-     "file": "loops/perc2/sp:loop_perc2.wav",
+     "file": "loops/perc2/sp-loop_perc2.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -5560,7 +5560,7 @@
      "rr": 1
     },
     {
-     "file": "loops/safari/sp:loop_safari.wav",
+     "file": "loops/safari/sp-loop_safari.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -5575,7 +5575,7 @@
      "rr": 1
     },
     {
-     "file": "loops/tabla/sp:loop_tabla.wav",
+     "file": "loops/tabla/sp-loop_tabla.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -5590,7 +5590,7 @@
      "rr": 1
     },
     {
-     "file": "loops/weirdo/sp:loop_weirdo.wav",
+     "file": "loops/weirdo/sp-loop_weirdo.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
@@ -5605,7 +5605,7 @@
      "rr": 1
     },
     {
-     "file": "loops/beat-a/sp:arovane_beat_a.wav",
+     "file": "loops/beat-a/sp-arovane_beat_a.wav",
      "root": 50,
      "lo": 50,
      "hi": 50,
@@ -5620,7 +5620,7 @@
      "rr": 1
     },
     {
-     "file": "loops/beat-b/sp:arovane_beat_b.wav",
+     "file": "loops/beat-b/sp-arovane_beat_b.wav",
      "root": 51,
      "lo": 51,
      "hi": 51,
@@ -5635,7 +5635,7 @@
      "rr": 1
     },
     {
-     "file": "loops/beat-c/sp:arovane_beat_c.wav",
+     "file": "loops/beat-c/sp-arovane_beat_c.wav",
      "root": 52,
      "lo": 52,
      "hi": 52,
@@ -5650,7 +5650,7 @@
      "rr": 1
     },
     {
-     "file": "loops/beat-d/sp:arovane_beat_d.wav",
+     "file": "loops/beat-d/sp-arovane_beat_d.wav",
      "root": 53,
      "lo": 53,
      "hi": 53,
@@ -5665,7 +5665,7 @@
      "rr": 1
     },
     {
-     "file": "loops/beat-e/sp:arovane_beat_e.wav",
+     "file": "loops/beat-e/sp-arovane_beat_e.wav",
      "root": 54,
      "lo": 54,
      "hi": 54,
@@ -5773,7 +5773,7 @@
    "offTime": 0.05,
    "zones": [
     {
-     "file": "bass/dnb-f/sp:bass_dnb_f.wav",
+     "file": "bass/dnb-f/sp-bass_dnb_f.wav",
      "root": 36,
      "lo": 36,
      "hi": 36,
@@ -5788,7 +5788,7 @@
      "rr": 1
     },
     {
-     "file": "bass/drop-c/sp:bass_drop_c.wav",
+     "file": "bass/drop-c/sp-bass_drop_c.wav",
      "root": 37,
      "lo": 37,
      "hi": 37,
@@ -5803,7 +5803,7 @@
      "rr": 1
     },
     {
-     "file": "bass/hard-c/sp:bass_hard_c.wav",
+     "file": "bass/hard-c/sp-bass_hard_c.wav",
      "root": 38,
      "lo": 38,
      "hi": 38,
@@ -5818,7 +5818,7 @@
      "rr": 1
     },
     {
-     "file": "bass/hit-c/sp:bass_hit_c.wav",
+     "file": "bass/hit-c/sp-bass_hit_c.wav",
      "root": 39,
      "lo": 39,
      "hi": 39,
@@ -5833,7 +5833,7 @@
      "rr": 1
     },
     {
-     "file": "bass/thick-c/sp:bass_thick_c.wav",
+     "file": "bass/thick-c/sp-bass_thick_c.wav",
      "root": 40,
      "lo": 40,
      "hi": 40,
@@ -5848,7 +5848,7 @@
      "rr": 1
     },
     {
-     "file": "bass/trance-c/sp:bass_trance_c.wav",
+     "file": "bass/trance-c/sp-bass_trance_c.wav",
      "root": 41,
      "lo": 41,
      "hi": 41,
@@ -5863,7 +5863,7 @@
      "rr": 1
     },
     {
-     "file": "bass/voxy-c/sp:bass_voxy_c.wav",
+     "file": "bass/voxy-c/sp-bass_voxy_c.wav",
      "root": 42,
      "lo": 42,
      "hi": 42,
@@ -5878,7 +5878,7 @@
      "rr": 1
     },
     {
-     "file": "bass/voxy-hit-c/sp:bass_voxy_hit_c.wav",
+     "file": "bass/voxy-hit-c/sp-bass_voxy_hit_c.wav",
      "root": 43,
      "lo": 43,
      "hi": 43,
@@ -5893,7 +5893,7 @@
      "rr": 1
     },
     {
-     "file": "bass/woodsy-c/sp:bass_woodsy_c.wav",
+     "file": "bass/woodsy-c/sp-bass_woodsy_c.wav",
      "root": 44,
      "lo": 44,
      "hi": 44,
@@ -5908,7 +5908,7 @@
      "rr": 1
     },
     {
-     "file": "bass/bass-g/sp:glitch_bass_g.wav",
+     "file": "bass/bass-g/sp-glitch_bass_g.wav",
      "root": 45,
      "lo": 45,
      "hi": 45,
@@ -5923,7 +5923,7 @@
      "rr": 1
     },
     {
-     "file": "bass/e-fifths/sp:guit_e_fifths.wav",
+     "file": "bass/e-fifths/sp-guit_e_fifths.wav",
      "root": 46,
      "lo": 46,
      "hi": 46,
@@ -5938,7 +5938,7 @@
      "rr": 1
     },
     {
-     "file": "bass/e-slide/sp:guit_e_slide.wav",
+     "file": "bass/e-slide/sp-guit_e_slide.wav",
      "root": 47,
      "lo": 47,
      "hi": 47,
@@ -5953,7 +5953,7 @@
      "rr": 1
     },
     {
-     "file": "bass/em9/sp:guit_em9.wav",
+     "file": "bass/em9/sp-guit_em9.wav",
      "root": 48,
      "lo": 48,
      "hi": 48,
@@ -5968,7 +5968,7 @@
      "rr": 1
     },
     {
-     "file": "bass/harmonics/sp:guit_harmonics.wav",
+     "file": "bass/harmonics/sp-guit_harmonics.wav",
      "root": 49,
      "lo": 49,
      "hi": 49,
