@@ -5,16 +5,16 @@
 //
 // - has none of : * ? " < > | \ and no control character;
 // - has no part that ends in a dot or a space, and no part that is a Windows device name (CON, PRN,
-//   AUX, NUL, COM0-9, LPT0-9, with any extension);
+//   AUX, NUL, COM0-9, LPT0-9, CONIN$, CONOUT$, with any extension);
 // - has no part over 255 bytes (UTF-8);
 // - isn't another of the pack's names once case is folded and Unicode is normalized (NFC), and no two
-//   of its folders are (they're one name on Windows and macOS).
+//   of its folders are, and no file is a folder's name (they're one name on Windows and macOS).
 //
 // Nothing here needs HO[LO] Desk: the recipes name their files with `portableName`, and the checks
 // (tools/check.mjs, and the tests: node --test tools/) refuse a name that isn't.
 
 const UNSAFE = /[:*?"<>|\\\u0000-\u001f\u007f]/gu;
-const DEVICE = /^(con|prn|aux|nul|com[0-9¹²³]|lpt[0-9¹²³])$/i;
+const DEVICE = /^(con|prn|aux|nul|com[0-9¹²³]|lpt[0-9¹²³]|conin\$|conout\$)$/i;
 
 /** A part's name before its first dot, as Windows reads it for a device ("con.wav" is CON). */
 const deviceStem = (part) => part.split('.')[0].replace(/ +$/, '');
@@ -54,7 +54,8 @@ const folded = (name) => name.normalize('NFC').toLowerCase();
 
 /**
  * Everything wrong with a pack's file names: each one that isn't portable, then any two (files, or
- * folders on the way to them) that are one name once case is folded and Unicode normalized.
+ * folders on the way to them, or a file and a folder) that are one name once case is folded and
+ * Unicode normalized.
  */
 export function nameProblems(paths) {
   const out = [];
@@ -75,6 +76,12 @@ export function nameProblems(paths) {
       else if (other !== folder)
         out.push(`the folders ${folder} and ${other} are one folder where case or Unicode's forms don't count`);
     }
+  }
+  // a file can't be a folder's name too ("kit/snare", and "kit/Snare/1.wav" where case doesn't count)
+  for (const [key, file] of files) {
+    const folder = folders.get(key);
+    if (folder !== undefined)
+      out.push(`${file} is a file, and ${folder} a folder: one name${folder === file ? '' : " where case or Unicode's forms don't count"}`);
   }
   return [...new Set(out)];
 }

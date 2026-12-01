@@ -36,8 +36,10 @@ describe("a pack's file names", () => {
   it("can't have a part ending in a dot or a space, or named as a Windows device", () => {
     assert.match(unportable('kit/kick./a.wav'), /ends in a dot/);
     assert.match(unportable('kit/kick.wav '), /ends in a space/);
-    for (const name of ['CON', 'con.wav', 'Prn.txt', 'AUX.tar.gz', 'nul', 'COM1.wav', 'com9', 'LPT1.wav', 'lpt3.flac', 'COM¹.wav', 'con .wav'])
+    for (const name of ['CON', 'con.wav', 'Prn.txt', 'AUX.tar.gz', 'nul', 'COM1.wav', 'com9', 'LPT1.wav', 'lpt3.flac', 'COM¹.wav', 'con .wav', 'CONIN$', 'conin$.wav', 'CONOUT$.txt'])
       assert.match(unportable(`kit/${name}`) ?? '', /device/, name);
+    assert.equal(unportable('kit/conin.wav'), null);
+    assert.equal(unportable('kit/conout$x.wav'), null);
     assert.match(unportable('CON/kick.wav'), /device/);
   });
 
@@ -57,13 +59,18 @@ describe("a pack's file names", () => {
     assert.match(nameProblems(['kit/café.wav', 'kit/café.wav']).join('\n'), /one name/);
     assert.match(nameProblems(['Kit/kick.wav', 'kit/snare.wav']).join('\n'), /folders/);
     assert.equal(nameProblems(['kit/kick.wav', 'kit/kick.wav']).length, 0);
+    // a file and a folder of one name: exactly, or but for case
+    assert.match(nameProblems(['kit/snare', 'kit/snare/1.wav']).join('\n'), /kit\/snare is a file, and kit\/snare a folder: one name$/m);
+    assert.match(nameProblems(['kit/snare', 'kit/Snare/1.wav']).join('\n'), /kit\/snare is a file, and kit\/Snare a folder: one name where case/);
+    assert.match(nameProblems(['kit/Snare/x/1.wav', 'kit/snare/x']).join('\n'), /kit\/snare\/x is a file, and kit\/Snare\/x a folder/);
+    assert.deepEqual(nameProblems(['kit/snare.wav', 'kit/snare/1.wav']), []);
   });
 
   it('are made portable from a download\'s name, the same each time', () => {
     assert.equal(portableName('sonic:tabla_dhec'), 'sonic-tabla_dhec');
     assert.equal(portableName('sp:bd_fat'), 'sp-bd_fat');
     assert.equal(portableName('bd_fat'), 'bd_fat');
-    for (const name of ['a:b*c?d"e<f>g|h\\i', 'tab\there', 'kick.', 'kick ', 'con', 'CON.wav', 'Lpt1', 'a:b.'])
+    for (const name of ['a:b*c?d"e<f>g|h\\i', 'tab\there', 'kick.', 'kick ', 'con', 'CON.wav', 'Lpt1', 'a:b.', 'CONIN$', 'conout$.wav'])
       assert.equal(unportable(portableName(name)), null, name);
     for (const name of ['sonic:tabla_dhec', 'kick. ', 'con.wav'])
       assert.equal(portableName(portableName(name)), portableName(name), name);
