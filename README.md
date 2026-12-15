@@ -75,7 +75,7 @@ version…) are listed with it, and every pack links to its own page.
 | [MTG Solo Saxophones](packs/mtg-sax/) | Woodwinds | 4 | 153 MB | CC BY 4.0 |
 | [Naked Drums (Wilkinson Audio)](packs/naked-drums/) | Drum kits | 1 | 388 MB | CC BY 4.0 |
 | [Nepalese Hand Bells (VCSL)](packs/nepal-bells/) | Percussion | 1 | 1 MB | CC0 1.0 |
-| [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) | Strings, Woodwinds, Brass | 11 | 361 MB | Free to use without restriction |
+| [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) | Strings, Woodwinds, Brass | 35 | 790 MB | Free to use without restriction |
 | [Pop Rock Kit](packs/pop-rock-kit/) | Drum kits | 1 | 52 MB | CC BY-SA 3.0 |
 | [Prog Kit (Big Rusty Drums, Frankensnare, VSCO 2)](packs/prog-kit/) | Drum kits | 1 | 223 MB | CC0 1.0 |
 | [Rock Kit (Karoryfer Big Rusty Drums)](packs/rock-kit/) | Drum kits | 1 | 172 MB | CC0 1.0 |
@@ -97,7 +97,7 @@ version…) are listed with it, and every pack links to its own page.
 | [Versilian Community Sample Library](packs/vcsl/) | Percussion, Tuned percussion, Guitars and plucked strings, Woodwinds | 22 | 198 MB | CC0 1.0 |
 | [Vintage Keys (Greg Sullivan, FreePats)](packs/vintage-keys/) | Pianos and keys | 3 | 149 MB | CC BY 3.0 |
 | [Vintage Rock Kit](packs/vintage-rock-kit/) | Drum kits | 1 | 61 MB | CC BY-SA 3.0 |
-| [VSCO 2 Community Edition](packs/vsco2/) | Pianos and keys, Percussion, Tuned percussion, Strings, Woodwinds, Brass | 57 | 1.5 GB | CC0 1.0 |
+| [VSCO 2 Community Edition](packs/vsco2/) | Pianos and keys, Percussion, Tuned percussion, Strings, Woodwinds, Brass | 62 | 1.6 GB | CC0 1.0 |
 
 ### Palettes
 
@@ -278,23 +278,23 @@ version…) are listed with it, and every pack links to its own page.
 
 | Instrument | Also played as | Pack |
 |---|---|---|
-| Basses (Layered) |  | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
+| Basses (Layered) | Pizzicato, Spiccato, Tremolo, Marcato, Fortepiano, Staccato | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
 | Cello |  | [Ethan Winer's Instruments](packs/ethan-winer/) |
 | Cellos | Pizzicato, Spiccato, Tremolo | [VSCO 2 Community Edition](packs/vsco2/) |
-| Cellos (Layered) |  | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
+| Cellos (Layered) | Pizzicato, Spiccato, Tremolo, Marcato, Fortepiano, Staccato | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
 | Celtic Harp |  | [Etherealwinds Harp II CE](packs/harp/) |
-| Contrabass | Pizzicato, Spiccato | [VSCO 2 Community Edition](packs/vsco2/) |
+| Contrabass | Pizzicato, Spiccato, Vibrato, Tremolo | [VSCO 2 Community Edition](packs/vsco2/) |
 | Erhu | Short | [Erhu](packs/erhu/) |
 | Harp |  | [VSCO 2 Community Edition](packs/vsco2/) |
 | Solo Cello | Staccato, Pizzicato | [Karoryfer x bigcat Cello](packs/bigcat-cello/) |
 | Solo Cello | Pizzicato | [University of Iowa MIS: Solo Strings](packs/iowa-strings/) |
 | Solo Viola | Pizzicato | [University of Iowa MIS: Solo Strings](packs/iowa-strings/) |
 | Solo Violin | Pizzicato | [University of Iowa MIS: Solo Strings](packs/iowa-strings/) |
-| Solo Violin |  | [VSCO 2 Community Edition](packs/vsco2/) |
+| Solo Violin | Pizzicato, Spiccato, Tremolo | [VSCO 2 Community Edition](packs/vsco2/) |
 | Violas | Pizzicato, Spiccato, Tremolo | [VSCO 2 Community Edition](packs/vsco2/) |
-| Violas (Layered) |  | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
+| Violas (Layered) | Pizzicato, Spiccato, Tremolo, Marcato, Fortepiano, Staccato | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
 | Violins | Pizzicato, Spiccato, Tremolo | [VSCO 2 Community Edition](packs/vsco2/) |
-| Violins (Layered) |  | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
+| Violins (Layered) | Pizzicato, Spiccato, Tremolo, Marcato, Fortepiano, Staccato | [Orchestral Sections (VSCO 2, Iowa, Karoryfer)](packs/orchestral-sections/) |
 
 ### Bass
 

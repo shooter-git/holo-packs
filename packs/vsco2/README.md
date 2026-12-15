@@ -3,8 +3,9 @@
 A free orchestra: Versilian Studios' [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE)
 (CC0), by Sam Gossner and contributors. The pipe organ is by Simon Dalzell.
 
-- **Strings:** violins, violas, cellos and contrabasses as sections, sustained, pizzicato and spiccato,
-  and tremolo for all but the basses. Also a solo violin and a harp.
+- **Strings:** violins, violas, cellos and a contrabass, sustained, pizzicato, spiccato and tremolo
+  (the contrabass with and without vibrato). Also a solo violin, sustained, pizzicato, spiccato and
+  tremolo, and a harp.
 - **Woodwinds:** flute (with and without vibrato), oboe, clarinet and bassoon, sustained and staccato.
 - **Brass:** French horns (open and muted), trombones (with vibrato too) and tuba, sustained and
   staccato.
@@ -21,6 +22,11 @@ every sample: true pitch, level, start, end and loop points (from
 [Hallowed Lanterns](https://github.com/shooter-git/hallowed-lanterns)' sample catalogs). Sustained
 notes loop where they were measured to.
 
+The solo violin's pizzicato, spiccato and tremolo and the contrabass's vibrato and tremolo were added
+later by [`strings.mjs`](strings.mjs), measured the same way the packs' recipes measure (their pitch
+and loudness), each layer as loud as the same way of playing in the sections. They have no loop
+points: a held note plays to the end of its recording (6 to 17 s).
+
 <!-- Below here is written from pack.json by `node tools/readme.mjs`: change the map, not this. -->
 
 ## At a glance
@@ -30,8 +36,8 @@ notes loop where they were measured to.
 | Id | `vsco2` |
 | License | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Credit | Using VSCO 2 Community Edition orchestral samples (CC0, Versilian Studios: Sam Gossner and contributors; the pipe organ by Simon Dalzell). |
-| Size | 1.5 GB on disk, 1466 sample files |
-| Instruments | 57 |
+| Size | 1.6 GB on disk, 1639 sample files |
+| Instruments | 62 |
 | Install | the studio's Library, **More packs → VSCO 2 Community Edition**, or `pnpm packs install vsco2` |
 
 ## Where its files come from
@@ -80,8 +86,13 @@ Taken as published from [sgossner/VSCO-2-CE](https://github.com/sgossner/VSCO-2-
 | Contrabass | `vsco2/basses` | Strings | E1–B3 | 2 | 1 | looped sustains |
 | Contrabass Pizzicato | `vsco2/basses_pizz` | Strings | E1–B3 | 2 | 2 |  |
 | Contrabass Spiccato | `vsco2/basses_spic` | Strings | E1–B3 | 2 | 2 |  |
+| Contrabass Vibrato | `vsco2/basses_vib` | Strings | F#1–B3 | 2 | 1 |  |
+| Contrabass Tremolo | `vsco2/basses_trem` | Strings | E1–B3 | 2 | 1 |  |
 | Harp | `vsco2/harp` | Strings | E1–F7 | 1 | 1 |  |
 | Solo Violin | `vsco2/solo_violin` | Strings | G3–C7 | 2 | 1 | looped sustains |
+| Solo Violin Pizzicato | `vsco2/solo_violin_pizz` | Strings | G3–C7 | 2 | 2 |  |
+| Solo Violin Spiccato | `vsco2/solo_violin_spic` | Strings | G3–C7 | 2 | 2 |  |
+| Solo Violin Tremolo | `vsco2/solo_violin_trem` | Strings | G3–C7 | 2 | 1 |  |
 | Violas | `vsco2/violas` | Strings | C3–D6 | 2 | 1 | looped sustains |
 | Violas Pizzicato | `vsco2/violas_pizz` | Strings | C3–D6 | 2 | 2 |  |
 | Violas Spiccato | `vsco2/violas_spic` | Strings | C3–D6 | 2 | 2 |  |
