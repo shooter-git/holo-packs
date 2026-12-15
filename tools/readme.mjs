@@ -183,6 +183,9 @@ export function groups(pack) {
   /** What a variant's title says beyond its sound's ("Steinway D Grand, Light" → "Light"). */
   const beyond = (title, base) => {
     const core = base.replace(/\s*\([^)]*\)\s*$/, '');
+    // a note in brackets the sound's title has too ("Violins Pizzicato (Layered)") says nothing more
+    const note = base.slice(core.length).trim();
+    if (note && title.endsWith(` ${note}`) && !title.startsWith(base)) title = title.slice(0, -note.length).trim();
     let rest = title.startsWith(base) ? title.slice(base.length) : title.startsWith(core) ? title.slice(core.length) : title;
     rest = rest.replace(/^[\s,]+/, '').trim();
     return /^\([^()]*\)$/.test(rest) ? rest.slice(1, -1) : rest;
