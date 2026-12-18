@@ -17,6 +17,9 @@
 //   piece that isn't in HO[LO] Desk or here yet is marked "coming".
 // - A multi-microphone instrument's microphones are well formed, and every hit has one zone a
 //   microphone, all of them alike but for their file, microphone and pan (they sound as one hit).
+// - An agent reaches everything it has: each instrument added to a track as "pack/name", and found by a
+//   search for its title, and each palette sound added as "pack/Sound name", by HO[LO] Desk's own agent
+//   tools, as on a computer with every pack here installed.
 // - No pack is someone's own (imported from their files, or made from files only they have).
 // - Every file it names is one any computer keeps (tools/names.mjs): no : * ? " < > | \ or control
 //   character, no part ending in a dot or a space or named as a Windows device, none over 255 bytes, and
@@ -32,6 +35,8 @@ const { packPaths, parseChecksums, pinPack, withRequired } = await holo('package
 const { checkSound, soundPacks, soundSampler } = await holo('packages/session/src/palettes.ts');
 const { padsFor, playsHits } = await holo('apps/web/src/ui/pads.ts');
 const { padProblems } = await holo('packages/session/src/kit-pads.ts');
+const agent = await holo('packages/agent/src/index.ts');
+const { newProject, parseProject } = await holo('packages/session/src/index.ts');
 
 const only = process.argv.slice(2);
 const packsDir = join(repo, 'packs');
@@ -50,6 +55,10 @@ const maps = new Map(
     }
   }),
 );
+/** Every pack's map as an installed pack is listed to an agent (one that doesn't parse left out). */
+const listed = [...maps.values()]
+  .filter(Boolean)
+  .map((m) => ({ id: m.id, name: m.name, instruments: m.instruments ?? [], sounds: m.sounds, requires: m.requires }));
 const notes = [];
 // a piece's folder words that its pad's name must have (by letters and digits)
 const WORDS = { 'hat-three-quarter': ['hat', '¾'] };
@@ -227,6 +236,7 @@ for (const id of readdirSync(packsDir).sort()) {
       }
     }
   }
+  if (pack && !problems.length) await agentProblems(id, pack, fail);
   if (problems.length) {
     failed++;
     console.error(`✗ ${id}`);
@@ -294,5 +304,45 @@ async function checkPalette(id, pack, fail) {
     if (absent.length && !s.coming)
       fail(`${at} it needs ${absent.join(' and ')}, which isn't here: mark it "coming" if it's on its way`);
     if (!absent.length && s.coming) notes.push(`${id}: "${s.name}" has everything it needs now: drop its "coming"`);
+  }
+}
+
+/** A tool of the agent's, called as its MCP server calls it: its arguments checked, then run. */
+async function use(name, args) {
+  const tool = agent.toolNamed(name);
+  if (!tool) throw new Error(`HO[LO] Desk's agent has no tool "${name}"`);
+  const checked = agent.check(tool.args, args);
+  if (!checked.ok) throw new Error(`${name}: ${checked.errors.join('; ')}`);
+  const song = newProject('Check');
+  song.tracks = [];
+  const api = agent.fakeJobApi(parseProject(song), { packs: listed });
+  const said = await tool.run({ api, middleC: 'C4', memory: agent.newMemory() }, checked.args);
+  return { said, project: api.project };
+}
+
+/** Whether an agent can add each of a pack's instruments and sounds, and find each instrument. */
+async function agentProblems(id, pack, fail) {
+  for (const m of pack.instruments ?? []) {
+    const ref = `${id}/${m.name}`;
+    try {
+      const { project } = await use('track_add', { name: 'Part', instrument: ref });
+      const i = project.tracks.find((t) => t.name === 'Part')?.instrument;
+      if (i?.type !== 'sampler' || `${i.pack}/${i.name}` !== ref)
+        fail(`instrument "${m.name}": an agent asking for ${ref} gets ${JSON.stringify(i)}`);
+      const search = (m.title || m.name).slice(0, 60);
+      const { said } = await use('instruments', { search });
+      if (!said.text.includes(ref)) fail(`instrument "${m.name}": an agent's search for "${search}" doesn't find it`);
+    } catch (err) {
+      fail(`instrument "${m.name}": an agent can't add it: ${err.message}`);
+    }
+  }
+  for (const s of pack.sounds ?? []) {
+    if (s.coming) continue;
+    try {
+      const { project } = await use('track_add', { name: 'Part', sound: `${id}/${s.name}` });
+      if (!project.tracks.some((t) => t.name === 'Part')) fail(`sound "${s.name}": an agent adding it gets no track`);
+    } catch (err) {
+      fail(`sound "${s.name}": an agent can't add it: ${err.message}`);
+    }
   }
 }
