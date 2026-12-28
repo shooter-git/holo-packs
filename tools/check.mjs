@@ -33,10 +33,10 @@ import { FREE, LICENSES } from './readme.mjs';
 
 const { packPaths, parseChecksums, pinPack, withRequired } = await holo('packages/music/src/packs.ts');
 const { checkSound, soundPacks, soundSampler } = await holo('packages/session/src/palettes.ts');
-const { padsFor, playsHits } = await holo('apps/web/src/ui/pads.ts');
+const { padsFor } = await holo('apps/web/src/ui/pads.ts');
 const { padProblems } = await holo('packages/session/src/kit-pads.ts');
 const agent = await holo('packages/agent/src/index.ts');
-const { newProject, parseProject } = await holo('packages/session/src/index.ts');
+const { newProject, parseProject, playsHits } = await holo('packages/session/src/index.ts');
 
 const only = process.argv.slice(2);
 const packsDir = join(repo, 'packs');
